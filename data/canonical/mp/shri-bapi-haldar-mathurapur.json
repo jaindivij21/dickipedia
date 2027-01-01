@@ -316,12 +316,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 68,
-      "value": 79
+      "value": 80
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Regarding need for construction of permanent embankments along riverbanks to control soil erosion in Mathurapur, West Bengal",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "21.12.2026",
+        "title": "Regarding need to undertake feasibility assessment and upgrade the Hatuganj-Raidighi Road in West Bengal to a National Highway",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "06.08.2026",
         "title": "Regarding need for approval and implementation of doubling of the Railway Line from Lakshmikantapur to Namkhana in South 24 Parganas, West Bengal",
@@ -369,19 +384,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 12.6,
-      "value": 9
+      "national_avg": 22.9,
+      "state_avg": 13.5,
+      "value": 12
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": 0.1,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 66,
-      "value": 74
+      "national_avg": 126,
+      "state_avg": 69,
+      "value": 79
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/bapi-haldar"
   },

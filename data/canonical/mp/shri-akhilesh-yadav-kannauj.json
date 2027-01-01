@@ -474,12 +474,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 92,
       "value": 45
     },
     "debate_titles": [
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
+      {
+        "date": "30.11.2026",
+        "title": "Opposed the introduction of The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "12.08.2026",
         "title": "The Foreign Contribution (Regulation) Amendment Bill, 2026 for Reference to Joint Committee",
@@ -572,18 +582,18 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.8,
-      "value": 18
+      "national_avg": 22.9,
+      "state_avg": 24.1,
+      "value": 20
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
+      "national_avg": 0.7,
+      "state_avg": 0.5,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 90,
+      "national_avg": 126,
+      "state_avg": 95,
       "value": 0
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/akhilesh-yadav"

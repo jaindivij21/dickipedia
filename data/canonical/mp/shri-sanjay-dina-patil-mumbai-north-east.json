@@ -376,12 +376,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
+      "state_avg": 85,
       "value": 83
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Permit sports sites only after all rules, medical facilities and trained staff are in place; strict government action.",
+        "type": "Special Mention"
+      },
       {
         "date": "10.08.2026",
         "title": "Regarding need for a comprehensive national regulatory framework, uniform safety standards and robust emergency medical infrastructure for adventure sports across the country",
@@ -469,19 +474,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 32,
-      "value": 17
+      "national_avg": 22.9,
+      "state_avg": 34.1,
+      "value": 18
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.9,
+      "national_avg": 0.7,
+      "state_avg": 1.6,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 181,
-      "value": 230
+      "national_avg": 126,
+      "state_avg": 190,
+      "value": 240
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/sanjay-dina-patil"
   },

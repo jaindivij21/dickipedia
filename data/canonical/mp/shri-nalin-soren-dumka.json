@@ -482,12 +482,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 87,
-      "value": 46
+      "state_avg": 88,
+      "value": 47
     },
     "debate_titles": [
+      {
+        "date": "22.12.2026",
+        "title": "Regarding need to ensure equitable distribution of water from Massanjore dam and improvement of irrigation facilities for farmers in Dumka Parliamentary Constituency, Jharkhand",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "10.08.2026",
         "title": "Regarding Need to introduce new Vande Bharat Express train on Ranchi-Bokaro-Dhanbad-Dumka route in Jharkhand",
@@ -515,19 +520,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 25.5,
-      "value": 5
+      "national_avg": 22.9,
+      "state_avg": 27,
+      "value": 6
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 1,
+      "national_avg": 0.7,
+      "state_avg": 1.3,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 145,
-      "value": 130
+      "national_avg": 126,
+      "state_avg": 153,
+      "value": 139
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/nalin-soren"
   },

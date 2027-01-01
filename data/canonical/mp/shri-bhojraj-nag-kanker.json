@@ -270,10 +270,10 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 87,
-      "value": 88
+      "value": 87
     },
     "debate_titles": [
       {
@@ -288,19 +288,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 12,
+      "national_avg": 22.9,
+      "state_avg": 12.6,
       "value": 2
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": null,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 144,
-      "value": 219
+      "national_avg": 126,
+      "state_avg": 150,
+      "value": 233
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/bhojraj-nag"
   },

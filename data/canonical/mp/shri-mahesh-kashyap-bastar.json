@@ -294,12 +294,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 87,
       "value": 82
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
+      {
+        "date": "28.12.2026",
+        "title": "Regarding need for a national policy to preserve and promote Halbi, Bhatri, Gondi and other tribal languages of Bastar, Chhattisgarh",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "10.08.2026",
         "title": "Regarding need to launch a special campaign for promotion and implementation of PM Suryaghar Muft Bijli Yojana in Bastar Parliamentary Constituency, Chhattisgar",
@@ -317,13 +327,13 @@
       },
       {
         "date": "16.03.2026",
-        "title": "Regarding census in Naxal affected Bijapur and Sukma districts in Chhattisgarh",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways",
+        "type": "Demands for Grants"
       },
       {
         "date": "16.03.2026",
-        "title": "Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways",
-        "type": "Demands for Grants"
+        "title": "Regarding census in Naxal affected Bijapur and Sukma districts in Chhattisgarh",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "11.03.2026",
@@ -377,19 +387,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 12,
-      "value": 15
+      "national_avg": 22.9,
+      "state_avg": 12.6,
+      "value": 17
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": null,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 144,
-      "value": 112
+      "national_avg": 126,
+      "state_avg": 150,
+      "value": 122
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/mahesh-kashyap"
   },

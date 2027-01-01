@@ -330,12 +330,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 67,
-      "value": 65
+      "state_avg": 68,
+      "value": 66
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
+      {
+        "date": "22.12.2026",
+        "title": "Supplementary Demands for Grants � First Batch for 2026-27",
+        "type": "Demands for Grants"
+      },
       {
         "date": "28.07.2026",
         "title": "The Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026",
@@ -423,19 +433,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 26.3,
-      "value": 17
+      "national_avg": 22.9,
+      "state_avg": 29.7,
+      "value": 19
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": null,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 77,
-      "value": 12
+      "national_avg": 126,
+      "state_avg": 80,
+      "value": 13
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/mian-altaf-ahmad"
   },

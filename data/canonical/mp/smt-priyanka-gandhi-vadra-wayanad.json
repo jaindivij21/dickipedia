@@ -702,12 +702,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 81,
-      "value": 84
+      "value": 85
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "Supply disruption in Lakshadweep",
+        "type": "Special Mention"
+      },
       {
         "date": "28.07.2026",
         "title": "The Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026",
@@ -765,19 +770,19 @@
       }
     ],
     "debates": {
-      "national_avg": 17.5,
-      "state_avg": 27.6,
-      "value": 11
+      "national_avg": 18.8,
+      "state_avg": 30.8,
+      "value": 12
     },
     "pmbs": {
-      "national_avg": 0.3,
-      "state_avg": 0.3,
+      "national_avg": 0.6,
+      "state_avg": 1.1,
       "value": 0
     },
     "questions": {
-      "national_avg": 107,
-      "state_avg": 115,
-      "value": 47
+      "national_avg": 113,
+      "state_avg": 122,
+      "value": 54
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/priyanka-gandhi-vadra"
   },

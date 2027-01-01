@@ -384,12 +384,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 89,
       "value": 91
     },
     "debate_titles": [
+      {
+        "date": "24.12.2026",
+        "title": "Regarding need to establish a Head Post Office at Madhepura, Bihar",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "06.08.2026",
         "title": "Regarding need to establish a specialised Cancer Hospital in Saharsa or Madhepura in Bihar",
@@ -442,12 +447,12 @@
       },
       {
         "date": "27.03.2025",
-        "title": "Request for Approval and Construction of Road Over Bridges (ROBs) in Saharsa, Bihar to Ease Traffic Congestion",
+        "title": "Request to Introduce Vande Bharat Train from Patna to Purnia via Saharsa-Madhepura",
         "type": "Special Mention"
       },
       {
         "date": "27.03.2025",
-        "title": "Request to Introduce Vande Bharat Train from Patna to Purnia via Saharsa-Madhepura",
+        "title": "Request for Approval and Construction of Road Over Bridges (ROBs) in Saharsa, Bihar to Ease Traffic Congestion",
         "type": "Special Mention"
       },
       {
@@ -522,19 +527,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.9,
-      "value": 26
+      "national_avg": 22.9,
+      "state_avg": 24.3,
+      "value": 27
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.6,
+      "national_avg": 0.7,
+      "state_avg": 0.8,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 104,
-      "value": 133
+      "national_avg": 126,
+      "state_avg": 110,
+      "value": 137
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/dinesh-chandra-yadav"
   },

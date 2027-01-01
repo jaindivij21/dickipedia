@@ -278,12 +278,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 88,
       "value": 88
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
+      {
+        "date": "22.12.2026",
+        "title": "Supplementary Demands for Grants � First Batch for 2026-27",
+        "type": "Demands for Grants"
+      },
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "12.08.2026",
         "title": "Regarding need to sanction a Special Central dedicated Relief Package to the flood and cloud bursts affected parts of Ladakh",
@@ -381,19 +396,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 19,
-      "value": 19
+      "national_avg": 22.9,
+      "state_avg": 22,
+      "value": 22
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": null,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 79,
-      "value": 79
+      "national_avg": 126,
+      "state_avg": 85,
+      "value": 85
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/mohmad-haneefa"
   },

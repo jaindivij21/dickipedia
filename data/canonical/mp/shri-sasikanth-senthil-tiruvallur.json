@@ -343,12 +343,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 80,
       "value": 88
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "i) The Central Goods and Services Tax (Amendment) Bill, 2026; ii) The Integrated Goods and Services Tax (Amendment) Bill, 2026; and iii) The Union Territory Goods and Services Tax (Amendment) Bill, 2026.",
+        "type": "Government Bills"
+      },
+      {
+        "date": "22.12.2026",
+        "title": "Regarding need to impress upon the Sri Lankan Government to release the Tamil fishermen arrested by Sri LankanNavy",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "16.03.2026",
         "title": "Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways",
@@ -371,23 +386,23 @@
       },
       {
         "date": "05.12.2025",
-        "title": "The Health Security se National Security Cess Bill, 2025",
-        "type": "Government Bills"
-      },
-      {
-        "date": "05.12.2025",
         "title": "Demand for Stoppage of Express and Super-Fast Trains at Tiruvallur",
         "type": "Special Mention"
       },
       {
-        "date": "03.12.2025",
-        "title": "Regarding need to take comprehensive measures to make Pulicat lake in Andhra Pradesh and Tamil Nadu a sustainable ecotourism hub",
-        "type": "LS - Matters under (Rule-377)"
+        "date": "05.12.2025",
+        "title": "The Health Security se National Security Cess Bill, 2025",
+        "type": "Government Bills"
       },
       {
         "date": "03.12.2025",
         "title": "The Central Excise (Amendment) Bill, 2025",
         "type": "Government Bills"
+      },
+      {
+        "date": "03.12.2025",
+        "title": "Regarding need to take comprehensive measures to make Pulicat lake in Andhra Pradesh and Tamil Nadu a sustainable ecotourism hub",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "23.07.2025",
@@ -421,19 +436,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 25.6,
-      "value": 14
+      "national_avg": 22.9,
+      "state_avg": 26.9,
+      "value": 17
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.6,
+      "national_avg": 0.7,
+      "state_avg": 1.1,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 132,
-      "value": 112
+      "national_avg": 126,
+      "state_avg": 139,
+      "value": 117
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/sasikanth-senthil"
   },

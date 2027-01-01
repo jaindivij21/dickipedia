@@ -356,12 +356,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 92,
       "value": 95
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "NDRF rescue centre for Bhind and Datia",
+        "type": "Special Mention"
+      },
+      {
+        "date": "21.12.2026",
+        "title": "Regarding need to provide fund utilization details and expedite pending development targets in Gohad Block under the Aspirational Blocks programme in Bhind District, Madhya Pradesh",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "17.04.2026",
         "title": "The Constitution (131st Amendment) Bill, 2026. ii) The Union Territories Laws (Amendment) Bill, 2026. iii) The Delimitation Bill, 2026.",
@@ -419,19 +429,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 18.4,
-      "value": 11
+      "national_avg": 22.9,
+      "state_avg": 19.3,
+      "value": 13
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
+      "national_avg": 0.7,
+      "state_avg": 0.8,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 136,
-      "value": 69
+      "national_avg": 126,
+      "state_avg": 143,
+      "value": 72
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/sandhya-ray"
   },

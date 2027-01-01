@@ -531,12 +531,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
-      "value": 68
+      "state_avg": 85,
+      "value": 69
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Build a good emergency helipad usable by air ambulances.",
+        "type": "Special Mention"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "Drought in Maharashtra",
+        "type": "Special Mention"
+      },
       {
         "date": "30.07.2026",
         "title": "Regarding need to establish modern electric Loco Shed, Carriage and Wagon Workshop and Rail Coach Manufacturing Unit in the vicinity of Purna Junction Railway Station in Parbhani, Maharashtra",
@@ -599,19 +609,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 32,
-      "value": 12
+      "national_avg": 22.9,
+      "state_avg": 34.1,
+      "value": 14
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.9,
+      "national_avg": 0.7,
+      "state_avg": 1.6,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 181,
-      "value": 237
+      "national_avg": 126,
+      "state_avg": 190,
+      "value": 248
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/sanjay-haribhau-jadhav"
   },

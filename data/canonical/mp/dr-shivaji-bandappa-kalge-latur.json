@@ -370,12 +370,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
-      "value": 92
+      "state_avg": 85,
+      "value": 93
     },
     "debate_titles": [
+      {
+        "date": "21.12.2026",
+        "title": "Regarding need for special Central financial assistance to address severe drought and drinking water crisis in Latur, Nanded and Dharashiv districts in Maharashtra",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "28.07.2026",
         "title": "Regarding need to take comprehensive measures to restore commercial flight services and to ensure regular air connectivity at Latur Airport, Maharashtra",
@@ -518,19 +523,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 32,
-      "value": 28
+      "national_avg": 22.9,
+      "state_avg": 34.1,
+      "value": 29
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.9,
+      "national_avg": 0.7,
+      "state_avg": 1.6,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 181,
-      "value": 225
+      "national_avg": 126,
+      "state_avg": 190,
+      "value": 231
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/dr-kalge-shivaji-bandappa"
   },

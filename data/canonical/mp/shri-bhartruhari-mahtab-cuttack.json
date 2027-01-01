@@ -481,12 +481,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 84,
       "value": 95
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "The Railways (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
+      {
+        "date": "28.12.2026",
+        "title": "Regarding need to formulate a comprehensive policy to extend social security measures to ageing gig and platform workers",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "12.08.2026",
         "title": "Regarding need to formulate regulatory safeguard, national guidelines and training framework for the use of AI by medical practitioners",
@@ -634,13 +644,13 @@
       },
       {
         "date": "19.03.2025",
-        "title": "Regarding need to release approved funds under Development of Wildlife Habitats Scheme to Odisha",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Discussion on the Demands for Grants Nos. 62 and 63 under the control of the Ministry of Jal Shakti",
+        "type": "Budget (General)"
       },
       {
         "date": "19.03.2025",
-        "title": "Discussion on the Demands for Grants Nos. 62 and 63 under the control of the Ministry of Jal Shakti",
-        "type": "Budget (General)"
+        "title": "Regarding need to release approved funds under Development of Wildlife Habitats Scheme to Odisha",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "17.03.2025",
@@ -654,13 +664,13 @@
       },
       {
         "date": "10.03.2025",
-        "title": "Regarding Polavaram Multi-purpose Project",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Urge upon the govt. to take immediate steps to appoint guards and construct a permanent boundary to protect historical site at Choudwar, Cuttack",
+        "type": "Special Mention"
       },
       {
         "date": "10.03.2025",
-        "title": "Urge upon the govt. to take immediate steps to appoint guards and construct a permanent boundary to protect historical site at Choudwar, Cuttack",
-        "type": "Special Mention"
+        "title": "Regarding Polavaram Multi-purpose Project",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "10.02.2025",
@@ -764,19 +774,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 25.5,
-      "value": 55
+      "national_avg": 22.9,
+      "state_avg": 26.4,
+      "value": 57
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
-      "value": 3
+      "national_avg": 0.7,
+      "state_avg": 0.6,
+      "value": 6
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 139,
-      "value": 299
+      "national_avg": 126,
+      "state_avg": 145,
+      "value": 310
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/bhartruhari-mahtab"
   },

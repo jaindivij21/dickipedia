@@ -284,12 +284,32 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 80,
-      "value": 84
+      "value": 85
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "The Railways (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
+      {
+        "date": "29.12.2026",
+        "title": "The National Anti-Doping (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "i) The Central Goods and Services Tax (Amendment) Bill, 2026; ii) The Integrated Goods and Services Tax (Amendment) Bill, 2026; and iii) The Union Territory Goods and Services Tax (Amendment) Bill, 2026.",
+        "type": "Government Bills"
+      },
       {
         "date": "18.03.2026",
         "title": "Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers Welfare",
@@ -317,12 +337,12 @@
       },
       {
         "date": "16.12.2025",
-        "title": "The Repealing and Amending Bill, 2025",
+        "title": "The Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Bill, 2025",
         "type": "Government Bills"
       },
       {
         "date": "16.12.2025",
-        "title": "The Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Bill, 2025",
+        "title": "The Repealing and Amending Bill, 2025",
         "type": "Government Bills"
       },
       {
@@ -352,13 +372,13 @@
       },
       {
         "date": "08.08.2024",
-        "title": "Regarding need to expedite the process of acquisition of land in Karuvadikuppam village in Puducherry acquired for establishment and expansion of Coast Guard Unit by Indian Navy",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "The Bhartiya Vayuyan Vidheyak, 2024",
+        "type": "Government Bills"
       },
       {
         "date": "08.08.2024",
-        "title": "The Bhartiya Vayuyan Vidheyak, 2024",
-        "type": "Government Bills"
+        "title": "Regarding need to expedite the process of acquisition of land in Karuvadikuppam village in Puducherry acquired for establishment and expansion of Coast Guard Unit by Indian Navy",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "05.08.2024",
@@ -372,19 +392,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 25.6,
-      "value": 16
+      "national_avg": 22.9,
+      "state_avg": 26.9,
+      "value": 20
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.6,
+      "national_avg": 0.7,
+      "state_avg": 1.1,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 132,
-      "value": 141
+      "national_avg": 126,
+      "state_avg": 139,
+      "value": 146
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/selvaraj-v"
   },

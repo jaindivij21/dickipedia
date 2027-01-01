@@ -400,12 +400,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 86,
-      "value": 61
+      "state_avg": 87,
+      "value": 63
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Regarding need to reform the appointment process of State Election Commissioners through constitutional amendments of Article 243K",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "i) The Central Goods and Services Tax (Amendment) Bill, 2026; ii) The Integrated Goods and Services Tax (Amendment) Bill, 2026; and iii) The Union Territory Goods and Services Tax (Amendment) Bill, 2026.",
+        "type": "Government Bills"
+      },
       {
         "date": "27.07.2026",
         "title": "Regarding need to take comprehensive measures for safety and security of women in Andhra Pradesh and other parts of country",
@@ -488,19 +498,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 19.5,
-      "value": 16
+      "national_avg": 22.9,
+      "state_avg": 21,
+      "value": 18
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.5,
+      "national_avg": 0.7,
+      "state_avg": 0.8,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 169,
-      "value": 148
+      "national_avg": 126,
+      "state_avg": 176,
+      "value": 153
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/p-v-midhun-reddy"
   },

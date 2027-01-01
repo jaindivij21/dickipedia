@@ -356,12 +356,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 92,
       "value": 100
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "i) The Central Goods and Services Tax (Amendment) Bill, 2026; ii) The Integrated Goods and Services Tax (Amendment) Bill, 2026; and iii) The Union Territory Goods and Services Tax (Amendment) Bill, 2026.",
+        "type": "Government Bills"
+      },
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "16.04.2026",
         "title": "The Constitution (131st Amendment) Bill, 2026. ii) The Union Territories Laws (Amendment) Bill, 2026. iii) The Delimitation Bill, 2026.",
@@ -394,13 +404,13 @@
       },
       {
         "date": "17.12.2025",
-        "title": "Regarding need to increase and operate Paddy Procurement Centers in Uttar Pradesh throughout the year and made available Urea, Potash and DAP in the State",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "The Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin): VB - G RAM G Bill, 2025",
+        "type": "Government Bills"
       },
       {
         "date": "17.12.2025",
-        "title": "The Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin): VB - G RAM G Bill, 2025",
-        "type": "Government Bills"
+        "title": "Regarding need to increase and operate Paddy Procurement Centers in Uttar Pradesh throughout the year and made available Urea, Potash and DAP in the State",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "11.12.2025",
@@ -414,13 +424,13 @@
       },
       {
         "date": "04.12.2025",
-        "title": "Request for Compensation and Safety Measures for Villages Affected by Wildlife Attacks in Shravasti and Bahraich Border Areas",
-        "type": "Special Mention"
+        "title": "Regarding implementation of Rotational Transfer Policy dated 23.06.2021 and Central Vigilance Commission guidelines for sensitive posts in Central Ground Water Board under Ministry of Jal Shakti",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "04.12.2025",
-        "title": "Regarding implementation of Rotational Transfer Policy dated 23.06.2021 and Central Vigilance Commission guidelines for sensitive posts in Central Ground Water Board under Ministry of Jal Shakti",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Request for Compensation and Safety Measures for Villages Affected by Wildlife Attacks in Shravasti and Bahraich Border Areas",
+        "type": "Special Mention"
       },
       {
         "date": "30.07.2025",
@@ -549,19 +559,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.8,
-      "value": 37
+      "national_avg": 22.9,
+      "state_avg": 24.1,
+      "value": 39
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
+      "national_avg": 0.7,
+      "state_avg": 0.5,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 90,
-      "value": 91
+      "national_avg": 126,
+      "state_avg": 95,
+      "value": 96
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/ram-shiromani-verma"
   },

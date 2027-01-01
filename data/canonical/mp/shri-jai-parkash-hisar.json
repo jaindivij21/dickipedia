@@ -369,12 +369,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 93,
+      "state_avg": 92,
       "value": 96
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Regarding need to set up a CGHS Wellness Centre in Hisar, Haryana",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "17.12.2025",
         "title": "The Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin): VB - G RAM G Bill, 2025",
@@ -402,19 +407,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 15.7,
-      "value": 5
+      "national_avg": 22.9,
+      "state_avg": 16.6,
+      "value": 6
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": null,
+      "national_avg": 0.7,
+      "state_avg": 0.6,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 104,
-      "value": 73
+      "national_avg": 126,
+      "state_avg": 111,
+      "value": 81
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/jai-parkash"
   },

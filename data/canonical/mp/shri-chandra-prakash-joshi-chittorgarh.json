@@ -401,12 +401,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 96,
-      "value": 97
+      "value": 98
     },
     "debate_titles": [
+      {
+        "date": "24.12.2026",
+        "title": "Regarding need to open a Kendriya Vidyalaya in Mavli or Vallabhnagar Assembly Constituency in Udaipur district, Rajasthan",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "27.03.2026",
         "title": "Request to Strengthen e-Mitra Service Centres and Address the Problems Faced by Operators",
@@ -464,17 +469,17 @@
       },
       {
         "date": "04.12.2025",
+        "title": "Request for Central Government Support for Circle Rate Revision and Land Compensation",
+        "type": "Special Mention"
+      },
+      {
+        "date": "04.12.2025",
         "title": "Request for Regulation of Ultra-Processed Foods to Protect Public Health",
         "type": "Special Mention"
       },
       {
         "date": "04.12.2025",
         "title": "Request for Comprehensive Development of the Devarahi Mata Temple Complex to Preserve Cultural Heritage",
-        "type": "Special Mention"
-      },
-      {
-        "date": "04.12.2025",
-        "title": "Request for Central Government Support for Circle Rate Revision and Land Compensation",
         "type": "Special Mention"
       },
       {
@@ -494,7 +499,7 @@
       },
       {
         "date": "28.03.2025",
-        "title": "Request for a CBI Inquiry into the Brutal Assault of an Army Officer and His Son by Punjab Police",
+        "title": "Request to Extend Train Services Beyond Dahanu and Improve Passenger Facilities at Gholvad Railway Station",
         "type": "Special Mention"
       },
       {
@@ -504,17 +509,12 @@
       },
       {
         "date": "28.03.2025",
-        "title": "Request to Extend Train Services Beyond Dahanu and Improve Passenger Facilities at Gholvad Railway Station",
+        "title": "Request for a CBI Inquiry into the Brutal Assault of an Army Officer and His Son by Punjab Police",
         "type": "Special Mention"
       },
       {
         "date": "27.03.2025",
         "title": "Request for Strict Action Against Disrespectful Remarks on National Heroes Like Maharana Sanga",
-        "type": "Special Mention"
-      },
-      {
-        "date": "25.03.2025",
-        "title": "Request for Additional Flight Service between Delhi and Jorhat",
         "type": "Special Mention"
       },
       {
@@ -525,6 +525,11 @@
       {
         "date": "25.03.2025",
         "title": "Request for Finalization of Alignment for Haldia-Raxaul Expressway for Improved Trade between Bihar and Nepal",
+        "type": "Special Mention"
+      },
+      {
+        "date": "25.03.2025",
+        "title": "Request for Additional Flight Service between Delhi and Jorhat",
         "type": "Special Mention"
       },
       {
@@ -549,6 +554,16 @@
       },
       {
         "date": "11.02.2025",
+        "title": "Request for Expedited Completion of Indo-Nepal Road Construction",
+        "type": "Special Mention"
+      },
+      {
+        "date": "11.02.2025",
+        "title": "Discussion on The Union Budget � 2025-2026",
+        "type": "Budget (General)"
+      },
+      {
+        "date": "11.02.2025",
         "title": "Request for Educational and Skill Development Centers for SC, ST, and OBC Communities in Rural Areas",
         "type": "Special Mention"
       },
@@ -559,18 +574,8 @@
       },
       {
         "date": "11.02.2025",
-        "title": "Request for Expedited Completion of Indo-Nepal Road Construction",
-        "type": "Special Mention"
-      },
-      {
-        "date": "11.02.2025",
         "title": "Request for Establishment of a Navodaya Vidyalaya in Beawar Region",
         "type": "Special Mention"
-      },
-      {
-        "date": "11.02.2025",
-        "title": "Discussion on The Union Budget � 2025-2026",
-        "type": "Budget (General)"
       },
       {
         "date": "04.02.2025",
@@ -624,19 +629,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 33.7,
-      "value": 43
+      "national_avg": 22.9,
+      "state_avg": 35.3,
+      "value": 44
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.8,
+      "national_avg": 0.7,
+      "state_avg": 1.6,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 161,
-      "value": 159
+      "national_avg": 126,
+      "state_avg": 170,
+      "value": 174
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/chandra-prakash-joshi"
   },

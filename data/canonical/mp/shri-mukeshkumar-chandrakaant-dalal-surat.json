@@ -365,12 +365,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 94,
       "value": 99
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Regarding need to introduce policies to encourage graduates from IITs and IIMs to promote enterpreneurship and startup ventures",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "The National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
+      {
+        "date": "21.12.2026",
+        "title": "Regarding need to safeguard the health of children from exposure to Lead, a toxic metal through effective intervention of Anaemia Mukt Bharat Abhiyan",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "10.08.2026",
         "title": "Regarding need to enhance LPG storage capacity, expand gas pipeline supply chain and alternative import routes/sources",
@@ -513,19 +528,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 11.4,
-      "value": 28
+      "national_avg": 22.9,
+      "state_avg": 12,
+      "value": 31
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0,
+      "national_avg": 0.7,
+      "state_avg": 0.2,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 127,
-      "value": 203
+      "national_avg": 126,
+      "state_avg": 135,
+      "value": 222
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/mukeshkumar-chandrakaant-dalal"
   },

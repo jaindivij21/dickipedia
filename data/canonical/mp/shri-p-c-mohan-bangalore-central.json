@@ -499,12 +499,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 80,
+      "state_avg": 81,
       "value": 95
     },
     "debate_titles": [
+      {
+        "date": "21.12.2026",
+        "title": "Regarding need to strengthen welfare and social security measures for benefits of Gig and platform workers",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "22.07.2026",
         "title": "Regarding need to constitute a regulatory body to prevent deepfake videos and to control misuse of Artificial Intelligence in the country",
@@ -547,19 +552,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 11.7,
-      "value": 8
+      "national_avg": 22.9,
+      "state_avg": 12.3,
+      "value": 9
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": 0.1,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 96,
-      "value": 228
+      "national_avg": 126,
+      "state_avg": 102,
+      "value": 241
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/p-c-mohan"
   },

@@ -298,12 +298,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 80,
-      "value": 84
+      "value": 85
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "i) The Central Goods and Services Tax (Amendment) Bill, 2026; ii) The Integrated Goods and Services Tax (Amendment) Bill, 2026; and iii) The Union Territory Goods and Services Tax (Amendment) Bill, 2026.",
+        "type": "Government Bills"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "Regarding need to curb the alarming surge in narcotics offences and cybercrime incidents in Tamil Nadu",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "10.08.2026",
         "title": "Regarding need to take comprehensive measures to prevent road accidents on all National Highways in the country",
@@ -366,12 +376,12 @@
       },
       {
         "date": "27.03.2025",
-        "title": "Request for Immediate Release of Pending Funds for MGNREGA, Education, and Disaster Relief in Tamil Nadu",
+        "title": "Request for Additional Funds for Synthetic Athletic Track and Youth Hostel Maintenance in Annai Sathya Sports Stadium, Thanjavur",
         "type": "Special Mention"
       },
       {
         "date": "27.03.2025",
-        "title": "Request for Additional Funds for Synthetic Athletic Track and Youth Hostel Maintenance in Annai Sathya Sports Stadium, Thanjavur",
+        "title": "Request for Immediate Release of Pending Funds for MGNREGA, Education, and Disaster Relief in Tamil Nadu",
         "type": "Special Mention"
       },
       {
@@ -466,19 +476,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 25.6,
-      "value": 32
+      "national_avg": 22.9,
+      "state_avg": 26.9,
+      "value": 34
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.6,
+      "national_avg": 0.7,
+      "state_avg": 1.1,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 132,
-      "value": 90
+      "national_avg": 126,
+      "state_avg": 139,
+      "value": 97
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/arun-nehru"
   },

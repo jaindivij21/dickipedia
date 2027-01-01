@@ -304,12 +304,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 92,
       "value": 99
     },
     "debate_titles": [
+      {
+        "date": "21.12.2026",
+        "title": "Regarding need to cap trade margins on life saving medicines for heart, diabetes and kidney diseases to ensure affordability",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "11.08.2026",
         "title": "Regarding need to introduce a simple, transparent and consumer-friendly health ratings system for packaged food items and restaurants",
@@ -397,19 +402,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.8,
-      "value": 17
+      "national_avg": 22.9,
+      "state_avg": 24.1,
+      "value": 18
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
+      "national_avg": 0.7,
+      "state_avg": 0.5,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 90,
-      "value": 93
+      "national_avg": 126,
+      "state_avg": 95,
+      "value": 100
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/anand-kumar"
   },

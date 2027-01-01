@@ -330,12 +330,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
-      "value": 92
+      "state_avg": 85,
+      "value": 93
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Clarify central and state policy; inquire into the delay; approve additional posts immediately.",
+        "type": "Special Mention"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "i) The Central Goods and Services Tax (Amendment) Bill, 2026; ii) The Integrated Goods and Services Tax (Amendment) Bill, 2026; and iii) The Union Territory Goods and Services Tax (Amendment) Bill, 2026.",
+        "type": "Government Bills"
+      },
+      {
+        "date": "22.12.2026",
+        "title": "Regarding need to include a separate OBC category and authenticated caste-wise data in Census 2027 to ensure accurate enumeration and representation",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "17.04.2026",
         "title": "The Constitution (131st Amendment) Bill, 2026. ii) The Union Territories Laws (Amendment) Bill, 2026. iii) The Delimitation Bill, 2026.",
@@ -458,18 +473,18 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 32,
-      "value": 24
+      "national_avg": 22.9,
+      "state_avg": 34.1,
+      "value": 27
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.9,
+      "national_avg": 0.7,
+      "state_avg": 1.6,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 181,
+      "national_avg": 126,
+      "state_avg": 190,
       "value": 65
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/dhanorkar-pratibha-suresh-alias-balubhau"

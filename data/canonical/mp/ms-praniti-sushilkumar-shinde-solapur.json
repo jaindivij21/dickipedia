@@ -462,12 +462,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
+      "state_avg": 85,
       "value": 91
     },
     "debate_titles": [
+      {
+        "date": "30.12.2026",
+        "title": "Regarding need to increase the subsidy rate from 90% to 100% under PM-KUSUM Scheme for the eligible small and marginal farmers in the country",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "22.12.2026",
+        "title": "Supplementary Demands for Grants � First Batch for 2026-27",
+        "type": "Demands for Grants"
+      },
       {
         "date": "27.07.2026",
         "title": "Regarding need for independent inquiry into alleged incident of police atrocities on student protesters in Delhi",
@@ -560,13 +570,13 @@
       },
       {
         "date": "27.03.2025",
-        "title": "Request for Immediate Relief and Policy Support for Farmers in Maharashtra",
-        "type": "Special Mention"
+        "title": "Regarding situation of Textile Industry in Solapur, Maharashtra due to increasing influx of low-cost Chinese micro-fibre materials",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "27.03.2025",
-        "title": "Regarding situation of Textile Industry in Solapur, Maharashtra due to increasing influx of low-cost Chinese micro-fibre materials",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Request for Immediate Relief and Policy Support for Farmers in Maharashtra",
+        "type": "Special Mention"
       },
       {
         "date": "21.03.2025",
@@ -595,12 +605,12 @@
       },
       {
         "date": "16.12.2024",
-        "title": "Demand to develop a textile park in Solapur",
+        "title": "Demand to raise the amount of MPLAD",
         "type": "Special Mention"
       },
       {
         "date": "16.12.2024",
-        "title": "Demand to raise the amount of MPLAD",
+        "title": "Demand to develop a textile park in Solapur",
         "type": "Special Mention"
       },
       {
@@ -665,19 +675,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 32,
-      "value": 39
+      "national_avg": 22.9,
+      "state_avg": 34.1,
+      "value": 41
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.9,
-      "value": 1
+      "national_avg": 0.7,
+      "state_avg": 1.6,
+      "value": 4
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 181,
-      "value": 171
+      "national_avg": 126,
+      "state_avg": 190,
+      "value": 183
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/praniti-sushilkumar-shinde"
   },

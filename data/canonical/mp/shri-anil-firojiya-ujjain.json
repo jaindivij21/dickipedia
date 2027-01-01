@@ -401,12 +401,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 92,
-      "value": 88
+      "value": 89
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "Extend Right to Education",
+        "type": "Special Mention"
+      },
       {
         "date": "02.04.2026",
         "title": "Request for Deployment of Central Security Forces at Shri Mahakaleshwar Temple in Ujjain",
@@ -464,19 +469,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 18.4,
-      "value": 11
+      "national_avg": 22.9,
+      "state_avg": 19.3,
+      "value": 12
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
+      "national_avg": 0.7,
+      "state_avg": 0.8,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 136,
-      "value": 139
+      "national_avg": 126,
+      "state_avg": 143,
+      "value": 142
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/anil-firojiya"
   },

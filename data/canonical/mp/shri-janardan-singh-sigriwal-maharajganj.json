@@ -525,12 +525,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 89,
       "value": 100
     },
     "debate_titles": [
+      {
+        "date": "30.12.2026",
+        "title": "Regarding need to establish a Krishi Vigyan Kendra at Baniyapur in Saran district, Bihar",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "22.12.2026",
+        "title": "Regarding need to open nationalised bank branches in Isuapur and Lakri Nabiganj Blocks in Maharajganj Parliamentary Constituency, Bihar",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "10.08.2026",
         "title": "Regarding need to open a Kendriya Vidyalaya in Jalalpur, Saran district, Bihar",
@@ -588,13 +598,13 @@
       },
       {
         "date": "05.12.2025",
-        "title": "Request for Establishment of Trauma Centres and Deployment of Fully Equipped Ambulances on National Highways 331 and 531 in Maharajganj, Bihar",
-        "type": "Special Mention"
+        "title": "Regarding need to provide financial assistance to farmers who lost their crops due to heavy rain in Bihar particularly in Maharajganj Parliamentary Constituency",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "05.12.2025",
-        "title": "Regarding need to provide financial assistance to farmers who lost their crops due to heavy rain in Bihar particularly in Maharajganj Parliamentary Constituency",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Request for Establishment of Trauma Centres and Deployment of Fully Equipped Ambulances on National Highways 331 and 531 in Maharajganj, Bihar",
+        "type": "Special Mention"
       },
       {
         "date": "18.08.2025",
@@ -608,13 +618,13 @@
       },
       {
         "date": "30.07.2025",
-        "title": "Demand for a river front in Maharaj ganj",
-        "type": "Special Mention"
+        "title": "Regarding construction of Saryu River Front in Maharajganj Parliamentary Constituency, Bihar",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "30.07.2025",
-        "title": "Regarding construction of Saryu River Front in Maharajganj Parliamentary Constituency, Bihar",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Demand for a river front in Maharaj ganj",
+        "type": "Special Mention"
       },
       {
         "date": "21.07.2025",
@@ -653,13 +663,13 @@
       },
       {
         "date": "04.02.2025",
-        "title": "Motion of Thanks on the President's Address",
-        "type": "Motion of Thanks on the President's Address"
+        "title": "Regarding need to provide mobile veterinary clinics in Maharajganj Parliamentary Constituency, Bihar",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "04.02.2025",
-        "title": "Regarding need to provide mobile veterinary clinics in Maharajganj Parliamentary Constituency, Bihar",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Motion of Thanks on the President's Address",
+        "type": "Motion of Thanks on the President's Address"
       },
       {
         "date": "17.12.2024",
@@ -728,19 +738,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.9,
-      "value": 39
+      "national_avg": 22.9,
+      "state_avg": 24.3,
+      "value": 41
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.6,
+      "national_avg": 0.7,
+      "state_avg": 0.8,
       "value": 3
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 104,
-      "value": 168
+      "national_avg": 126,
+      "state_avg": 110,
+      "value": 177
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/janardan-singh-sigriwal"
   },

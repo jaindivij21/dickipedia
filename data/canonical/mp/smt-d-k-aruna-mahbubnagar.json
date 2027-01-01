@@ -484,12 +484,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
-      "value": 84
+      "state_avg": 85,
+      "value": 85
     },
     "debate_titles": [
+      {
+        "date": "24.12.2026",
+        "title": "Regarding need to regularise the services of contractual and outsourced employees working under National Health Mission in Telangana",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "12.08.2026",
         "title": "Regarding need to ensure effective and efficient implementation of Prime Minsiter Dhana-Dhaanya Krishi Yojana in aspirational districts of Telangana",
@@ -627,19 +632,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 16.2,
-      "value": 27
+      "national_avg": 22.9,
+      "state_avg": 18.1,
+      "value": 28
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.1,
+      "national_avg": 0.7,
+      "state_avg": 0.3,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 123,
-      "value": 167
+      "national_avg": 126,
+      "state_avg": 129,
+      "value": 177
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/aruna-d-k"
   },

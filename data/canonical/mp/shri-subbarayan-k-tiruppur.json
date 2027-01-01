@@ -319,12 +319,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 80,
       "value": 64
     },
     "debate_titles": [
+      {
+        "date": "22.12.2026",
+        "title": "Supplementary Demands for Grants � First Batch for 2026-27",
+        "type": "Demands for Grants"
+      },
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "31.07.2026",
         "title": "Regarding problems of forest dwellers and Tribals due to the eviction process in Srivilliputhur Megamalal Tiger Reserve, Tamil Nadu",
@@ -447,19 +457,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 25.6,
-      "value": 24
+      "national_avg": 22.9,
+      "state_avg": 26.9,
+      "value": 26
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.6,
+      "national_avg": 0.7,
+      "state_avg": 1.1,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 132,
-      "value": 136
+      "national_avg": 126,
+      "state_avg": 139,
+      "value": 142
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/k-subbarayan"
   },

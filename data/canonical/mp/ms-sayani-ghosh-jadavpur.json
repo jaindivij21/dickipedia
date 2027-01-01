@@ -380,12 +380,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 68,
-      "value": 84
+      "value": 83
     },
     "debate_titles": [
+      {
+        "date": "01.12.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "11.03.2026",
         "title": "Resolution regarding Removal of Speaker",
@@ -448,19 +453,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 12.6,
-      "value": 12
+      "national_avg": 22.9,
+      "state_avg": 13.5,
+      "value": 13
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": 0.1,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 66,
-      "value": 107
+      "national_avg": 126,
+      "state_avg": 69,
+      "value": 111
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/sayani-ghosh"
   },

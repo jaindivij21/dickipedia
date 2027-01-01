@@ -283,12 +283,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 92,
       "value": 97
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "The Railways (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
+      {
+        "date": "22.12.2026",
+        "title": "Regarding need to restore commercial air services from Birsi Airport, Gondia, Maharashtra and ensure regular air connectivity with major cities",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "03.08.2026",
         "title": "Regarding need to establish Institute of Space Science and Technology or its regional campus in Balaghat, Madhya Pradesh",
@@ -526,19 +536,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 18.4,
-      "value": 47
+      "national_avg": 22.9,
+      "state_avg": 19.3,
+      "value": 49
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
-      "value": 3
+      "national_avg": 0.7,
+      "state_avg": 0.8,
+      "value": 6
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 136,
-      "value": 249
+      "national_avg": 126,
+      "state_avg": 143,
+      "value": 263
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/bharti-pardhi"
   },

@@ -326,12 +326,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 80,
-      "value": 86
+      "state_avg": 81,
+      "value": 87
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Regarding need to take comprehensive steps to address human-elephant conflict in Udupi-Chikkamagaluru Parliamentary Constituency",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "11.08.2026",
         "title": "Regarding need to increase the ceiling of wage under Employees' State Insurance Scheme to Rs. 35000/-",
@@ -429,19 +434,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 11.7,
-      "value": 19
+      "national_avg": 22.9,
+      "state_avg": 12.3,
+      "value": 20
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": 0.1,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 96,
-      "value": 228
+      "national_avg": 126,
+      "state_avg": 102,
+      "value": 236
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary"
   },

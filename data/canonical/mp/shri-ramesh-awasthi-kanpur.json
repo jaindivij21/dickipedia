@@ -322,12 +322,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 92,
       "value": 97
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Regarding need to expedite installation of the remaining machines and laboratories at the MSME Technology Centre (Tool Room), Kanpur, Uttar Pradesh",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "24.12.2026",
+        "title": "i) The Central Goods and Services Tax (Amendment) Bill, 2026; ii) The Integrated Goods and Services Tax (Amendment) Bill, 2026; and iii) The Union Territory Goods and Services Tax (Amendment) Bill, 2026.",
+        "type": "Government Bills"
+      },
+      {
+        "date": "22.12.2026",
+        "title": "Regarding early commencement of construction of the approved elevated road from Gol Chauraha to Ramadevi Chauraha in Kanpur, Uttar pradesh",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "04.08.2026",
         "title": "Regarding inclusion of Kanpur in the DPR of Delhi-Varanasi Bullet Train Project",
@@ -445,19 +460,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.8,
-      "value": 23
+      "national_avg": 22.9,
+      "state_avg": 24.1,
+      "value": 26
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
-      "value": 0
+      "national_avg": 0.7,
+      "state_avg": 0.5,
+      "value": 1
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 90,
-      "value": 113
+      "national_avg": 126,
+      "state_avg": 95,
+      "value": 133
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/ramesh-awasthi"
   },

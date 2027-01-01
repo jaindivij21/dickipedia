@@ -359,12 +359,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 92,
       "value": 97
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
       {
         "date": "31.07.2026",
         "title": "Regarding need to develop Karaundi, a village in Katni district, Madhya Pradesh recognised as the geographical center point of India, as a tourist destination under Swadesh Darshan Scheme",
@@ -402,19 +407,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 18.4,
-      "value": 7
+      "national_avg": 22.9,
+      "state_avg": 19.3,
+      "value": 8
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
+      "national_avg": 0.7,
+      "state_avg": 0.8,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 136,
-      "value": 172
+      "national_avg": 126,
+      "state_avg": 143,
+      "value": 178
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/himadri-singh"
   },

@@ -542,12 +542,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 86,
-      "value": 82
+      "state_avg": 87,
+      "value": 83
     },
     "debate_titles": [
+      {
+        "date": "22.12.2026",
+        "title": "Regarding need to establish a High-speed Regional Rail Corridor connecting Alluri Sitarama Raju International Airport at Bhogapuram with Anakapalli and Srikakulam in Andhra Pradesh",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "11.08.2026",
         "title": "Regarding need for a Comprehensive Coastal Protection and Disaster Resilience Programme for Anakapalli Coast, Andhra Pradesh",
@@ -645,19 +650,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 19.5,
-      "value": 19
+      "national_avg": 22.9,
+      "state_avg": 21,
+      "value": 20
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.5,
+      "national_avg": 0.7,
+      "state_avg": 0.8,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 169,
-      "value": 138
+      "national_avg": 126,
+      "state_avg": 176,
+      "value": 143
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/c-m-ramesh"
   },

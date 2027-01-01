@@ -352,12 +352,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 80,
+      "state_avg": 81,
       "value": 81
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "Drought in Karnataka",
+        "type": "Special Mention"
+      },
       {
         "date": "12.08.2026",
         "title": "Regarding need to strengthen infrastructure to address the rising incidences of cyber crimes in Davanagere district, Karnataka and other parts of the country",
@@ -495,19 +500,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 11.7,
-      "value": 27
+      "national_avg": 22.9,
+      "state_avg": 12.3,
+      "value": 28
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": 0.1,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 96,
-      "value": 106
+      "national_avg": 126,
+      "state_avg": 102,
+      "value": 113
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun"
   },

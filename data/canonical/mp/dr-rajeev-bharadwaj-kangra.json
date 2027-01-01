@@ -301,12 +301,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 90,
       "value": 97
     },
     "debate_titles": [
+      {
+        "date": "21.12.2026",
+        "title": "Regarding need to develop Kangra and Chamba districts in Himachal Pradesh as national religious and natural tourism Circuit under Swadesh Darshan Scheme",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "12.08.2026",
         "title": "Regarding need to set up Sikri Dhar Cement Plant in Chamba district, Himachal Pradesh",
@@ -384,19 +389,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 24.5,
-      "value": 15
+      "national_avg": 22.9,
+      "state_avg": 25,
+      "value": 16
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": null,
+      "national_avg": 0.7,
+      "state_avg": 0.8,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 166,
-      "value": 121
+      "national_avg": 126,
+      "state_avg": 173,
+      "value": 126
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/rajeev-bhardwaj"
   },

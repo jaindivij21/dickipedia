@@ -544,12 +544,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
+      "state_avg": 85,
       "value": 99
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "Distress of onion farmers",
+        "type": "Special Mention"
+      },
+      {
+        "date": "21.12.2026",
+        "title": "Regarding need for special CAG audit and CBI inquiry into alleged irregularities in procurement of Onion in Maharashtra",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "04.08.2026",
         "title": "Regarding need for CBI investigation into alleged irregularities in appointments of teaching and non-teaching staff in Nashik Education division, Maharashtra",
@@ -697,19 +707,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 32,
-      "value": 29
+      "national_avg": 22.9,
+      "state_avg": 34.1,
+      "value": 31
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.9,
+      "national_avg": 0.7,
+      "state_avg": 1.6,
       "value": 2
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 181,
-      "value": 150
+      "national_avg": 126,
+      "state_avg": 190,
+      "value": 157
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/bachhav-shobha-dinesh"
   },

@@ -423,12 +423,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 80,
       "value": 93
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "The Railways (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
+      {
+        "date": "22.12.2026",
+        "title": "Supplementary Demands for Grants � First Batch for 2026-27",
+        "type": "Demands for Grants"
+      },
       {
         "date": "11.08.2026",
         "title": "Regarding need to continue with 100% Central Government grant-in-aid support for old age homes and senior citizen welfare programmes",
@@ -546,19 +556,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 25.6,
-      "value": 23
+      "national_avg": 22.9,
+      "state_avg": 26.9,
+      "value": 25
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.6,
+      "national_avg": 0.7,
+      "state_avg": 1.1,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 132,
-      "value": 111
+      "national_avg": 126,
+      "state_avg": 139,
+      "value": 116
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/sachithanantham-r"
   },

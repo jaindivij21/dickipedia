@@ -442,12 +442,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 85,
-      "value": 77
+      "state_avg": 86,
+      "value": 79
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Long-term institutional support, through the Commerce Ministry directly or CSIR.",
+        "type": "Special Mention"
+      },
+      {
+        "date": "24.12.2026",
+        "title": "Opposed the introduction of The Banking Corporate Governance Reforms Bill, 2026",
+        "type": "Government Bills"
+      },
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "28.07.2026",
         "title": "The Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026",
@@ -560,13 +575,13 @@
       },
       {
         "date": "04.12.2024",
-        "title": "Request from govt to Develop a framework to grant ST status to the Tai-Ahom, Moran, Motok, Koch-Rajbongshi, Chutiya, and Tea Tribe communities without infringing upon the rights of existing ST groups",
-        "type": "Special Mention"
+        "title": "Regarding need to expedite construction of bridge connecting Jorhat and Majuli in Assam",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "04.12.2024",
-        "title": "Regarding need to expedite construction of bridge connecting Jorhat and Majuli in Assam",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Request from govt to Develop a framework to grant ST status to the Tai-Ahom, Moran, Motok, Koch-Rajbongshi, Chutiya, and Tea Tribe communities without infringing upon the rights of existing ST groups",
+        "type": "Special Mention"
       },
       {
         "date": "03.12.2024",
@@ -615,19 +630,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 15.2,
-      "value": 33
+      "national_avg": 22.9,
+      "state_avg": 16.3,
+      "value": 36
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.1,
+      "national_avg": 0.7,
+      "state_avg": 0.3,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 92,
-      "value": 147
+      "national_avg": 126,
+      "state_avg": 97,
+      "value": 154
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/gaurav-gogoi"
   },

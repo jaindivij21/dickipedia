@@ -876,12 +876,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 92,
-      "value": 87
+      "value": 88
     },
     "debate_titles": [
+      {
+        "date": "30.12.2026",
+        "title": "Regarding need to expedite construction of Jaunpur Bypass (NH135A) and other National Highway Projects in Jaunpur district, Uttar Pradesh",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "06.08.2026",
         "title": "Regarding need to make available adequate Urea to farmers in Jaunpur district, Uttar Pradesh",
@@ -894,13 +899,13 @@
       },
       {
         "date": "27.03.2026",
-        "title": "Regarding transparency in industrial licences issued to cigarette and tobacco manufacturing units in the country",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Request for SC Status for Kumhar Community in Uttar Pradesh",
+        "type": "Special Mention"
       },
       {
         "date": "27.03.2026",
-        "title": "Request for SC Status for Kumhar Community in Uttar Pradesh",
-        "type": "Special Mention"
+        "title": "Regarding transparency in industrial licences issued to cigarette and tobacco manufacturing units in the country",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "23.03.2026",
@@ -929,23 +934,23 @@
       },
       {
         "date": "03.04.2025",
-        "title": "Regarding the difficulties faced by the people to record their thumb impression on biometric identification machine to avail the benefits of subsidized foodgrains under National Food Security Act",
-        "type": "LS - Matters under (Rule-377)"
-      },
-      {
-        "date": "03.04.2025",
         "title": "Request for Conservation and Beautification of Gujar Pond in Jaunpur for Environmental and Economic Development",
         "type": "Special Mention"
       },
       {
-        "date": "25.03.2025",
-        "title": "Request for a Comprehensive Plan to Revive and Conserve Gomti River, including Removal of Encroachments, Installation of New STPs, and Afforestation Along the Riverbanks",
-        "type": "Special Mention"
+        "date": "03.04.2025",
+        "title": "Regarding the difficulties faced by the people to record their thumb impression on biometric identification machine to avail the benefits of subsidized foodgrains under National Food Security Act",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "25.03.2025",
         "title": "Regarding implementation of Pradhan Mantri Fasal Bima Yojana and PM Kisan Samman Nidhi Scheme in Jaunpur Parliamentary Constituency, Uttar Pradesh",
         "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "25.03.2025",
+        "title": "Request for a Comprehensive Plan to Revive and Conserve Gomti River, including Removal of Encroachments, Installation of New STPs, and Afforestation Along the Riverbanks",
+        "type": "Special Mention"
       },
       {
         "date": "17.12.2024",
@@ -964,19 +969,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.8,
-      "value": 16
+      "national_avg": 22.9,
+      "state_avg": 24.1,
+      "value": 17
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
+      "national_avg": 0.7,
+      "state_avg": 0.5,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 90,
-      "value": 131
+      "national_avg": 126,
+      "state_avg": 95,
+      "value": 138
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/babu-singh-kushwaha"
   },

@@ -324,12 +324,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 94,
       "value": 94
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
       {
         "date": "17.03.2026",
         "title": "Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways",
@@ -372,19 +377,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 11.4,
-      "value": 8
+      "national_avg": 22.9,
+      "state_avg": 12,
+      "value": 9
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0,
+      "national_avg": 0.7,
+      "state_avg": 0.2,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 127,
-      "value": 92
+      "national_avg": 126,
+      "state_avg": 135,
+      "value": 100
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/dhaval-laxmanbhai-patel"
   },

@@ -1125,12 +1125,32 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
-      "value": 84
+      "state_avg": 85,
+      "value": 85
     },
     "debate_titles": [
+      {
+        "date": "30.12.2026",
+        "title": "Regarding construction of additional ROB and RUB at Ramakrishnapuram and Fatehnagar in Malkajgiri Parliamentary Constituency, Telangana",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "24.12.2026",
+        "title": "i) The Central Goods and Services Tax (Amendment) Bill, 2026; ii) The Integrated Goods and Services Tax (Amendment) Bill, 2026; and iii) The Union Territory Goods and Services Tax (Amendment) Bill, 2026.",
+        "type": "Government Bills"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "Regarding need to establish an ESIC medical college at ESIC hospital campus in Nacharam, Hyderabad",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "03.08.2026",
         "title": "Regarding need to include persons suffering from Kidney disease and undergoing dialysis under the Rights of Persons with Disabilities Act, 2016",
@@ -1248,19 +1268,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 16.2,
-      "value": 23
+      "national_avg": 22.9,
+      "state_avg": 18.1,
+      "value": 27
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.1,
+      "national_avg": 0.7,
+      "state_avg": 0.3,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 123,
-      "value": 190
+      "national_avg": 126,
+      "state_avg": 129,
+      "value": 197
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/eatala-rajender"
   },

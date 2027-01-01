@@ -364,12 +364,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 92,
-      "value": 97
+      "value": 98
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "i) The Central Goods and Services Tax (Amendment) Bill, 2026; ii) The Integrated Goods and Services Tax (Amendment) Bill, 2026; and iii) The Union Territory Goods and Services Tax (Amendment) Bill, 2026.",
+        "type": "Government Bills"
+      },
+      {
+        "date": "21.12.2026",
+        "title": "Regarding need for monkey census, their rehabilitation and sterilization in Kasganj district, Uttar Pradesh to curb monkey menace",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "29.07.2026",
         "title": "Regarding need to ensure availability of Urea and DAP to farmers in hassle-free manner in Etah and Kasganj districts in Uttar Pradesh",
@@ -477,13 +487,13 @@
       },
       {
         "date": "12.03.2025",
-        "title": "Regarding need to include Etah as a tourist destination in the list of 50 tourist destinations to be developed through �challenge mode�",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Request for Relocation and Establishment of New Bus Stands to Ease Traffic and Promote Development in Etah and Kasganj",
+        "type": "Special Mention"
       },
       {
         "date": "12.03.2025",
-        "title": "Request for Relocation and Establishment of New Bus Stands to Ease Traffic and Promote Development in Etah and Kasganj",
-        "type": "Special Mention"
+        "title": "Regarding need to include Etah as a tourist destination in the list of 50 tourist destinations to be developed through �challenge mode�",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "07.02.2025",
@@ -547,19 +557,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.8,
-      "value": 35
+      "national_avg": 22.9,
+      "state_avg": 24.1,
+      "value": 37
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
-      "value": 0
+      "national_avg": 0.7,
+      "state_avg": 0.5,
+      "value": 2
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 90,
-      "value": 134
+      "national_avg": 126,
+      "state_avg": 95,
+      "value": 139
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/devesh-shakya"
   },

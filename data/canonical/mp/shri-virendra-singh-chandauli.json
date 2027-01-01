@@ -559,12 +559,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 92,
-      "value": 94
+      "value": 93
     },
     "debate_titles": [
+      {
+        "date": "24.12.2026",
+        "title": "i) The Central Goods and Services Tax (Amendment) Bill, 2026; ii) The Integrated Goods and Services Tax (Amendment) Bill, 2026; and iii) The Union Territory Goods and Services Tax (Amendment) Bill, 2026.",
+        "type": "Government Bills"
+      },
       {
         "date": "10.08.2026",
         "title": "Regarding need to develop a tourist circuit connecting historical, natural and spiritual places in Chandoli district, Uttar Pradesh",
@@ -617,13 +622,13 @@
       },
       {
         "date": "04.12.2025",
-        "title": "The Health Security Se National Security Cess Bill, 2025",
-        "type": "Government Bills"
+        "title": "Request for Proper Rehabilitation and Compensation of Residents Affected by Road Widening in Varanasi",
+        "type": "Special Mention"
       },
       {
         "date": "04.12.2025",
-        "title": "Request for Proper Rehabilitation and Compensation of Residents Affected by Road Widening in Varanasi",
-        "type": "Special Mention"
+        "title": "The Health Security Se National Security Cess Bill, 2025",
+        "type": "Government Bills"
       },
       {
         "date": "01.12.2025",
@@ -662,13 +667,13 @@
       },
       {
         "date": "26.03.2025",
-        "title": "The \"Tribhuvan\" Sahkari University Bill, 2025",
-        "type": "Government Bills"
+        "title": "Regarding alleged irregularities in utilization of CSR fund",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "26.03.2025",
-        "title": "Regarding alleged irregularities in utilization of CSR fund",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "The \"Tribhuvan\" Sahkari University Bill, 2025",
+        "type": "Government Bills"
       },
       {
         "date": "19.03.2025",
@@ -762,19 +767,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.8,
-      "value": 39
+      "national_avg": 22.9,
+      "state_avg": 24.1,
+      "value": 40
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
+      "national_avg": 0.7,
+      "state_avg": 0.5,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 90,
-      "value": 79
+      "national_avg": 126,
+      "state_avg": 95,
+      "value": 83
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/birendra-singh"
   },

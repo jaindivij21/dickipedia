@@ -374,12 +374,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
-      "value": 83
+      "state_avg": 85,
+      "value": 84
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "Regarding need to provide financial assistance to address drought situation in Telangana alongwith release of funds pending under NDRF and SDRF to the State",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "16.12.2025",
         "title": "Regarding need to declare Mahatma Basaveshwara Jayanti as a National event and include his ideals in school curriculum in the country",
@@ -427,19 +432,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 16.2,
-      "value": 9
+      "national_avg": 22.9,
+      "state_avg": 18.1,
+      "value": 10
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.1,
+      "national_avg": 0.7,
+      "state_avg": 0.3,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 123,
-      "value": 165
+      "national_avg": 126,
+      "state_avg": 129,
+      "value": 171
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/suresh-kumar-shetkar"
   },

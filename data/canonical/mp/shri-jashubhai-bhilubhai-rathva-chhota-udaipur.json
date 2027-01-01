@@ -371,12 +371,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 94,
       "value": 96
     },
     "debate_titles": [
+      {
+        "date": "30.12.2026",
+        "title": "Regarding need to regulate illegal sand mining on the Orsang river in Chhota Udaipur Parliamentary Constituency, Gujarat",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "24.12.2026",
+        "title": "Regarding need to curb illegal sand mining in the Orsang river in Chhota Udaipur Parliamentary Constituency, Gujarat",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "10.08.2026",
         "title": "Regarding need to improve mobile telecommunication and internet services in Chhota Udaipur Parliamentary Constituency, Gujarat",
@@ -399,19 +409,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 11.4,
-      "value": 4
+      "national_avg": 22.9,
+      "state_avg": 12,
+      "value": 6
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0,
+      "national_avg": 0.7,
+      "state_avg": 0.2,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 127,
-      "value": 149
+      "national_avg": 126,
+      "state_avg": 135,
+      "value": 162
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/jashubhai-bhilubhai-rathva"
   },

@@ -1213,12 +1213,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 81,
-      "value": 75
+      "value": 76
     },
     "debate_titles": [
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "07.08.2026",
         "title": "Regarding need for a coordinated and comprehensive mechanism to curb drug trafficking and rising substance abuse among youth across the country",
@@ -1316,19 +1321,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 34.5,
-      "value": 19
+      "national_avg": 22.9,
+      "state_avg": 37.7,
+      "value": 20
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 1.4,
+      "national_avg": 0.7,
+      "state_avg": 2.2,
       "value": 2
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 141,
-      "value": 147
+      "national_avg": 126,
+      "state_avg": 148,
+      "value": 154
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil"
   },

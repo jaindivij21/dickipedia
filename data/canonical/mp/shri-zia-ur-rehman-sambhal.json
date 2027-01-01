@@ -482,12 +482,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 92,
       "value": 98
     },
     "debate_titles": [
+      {
+        "date": "30.12.2026",
+        "title": "Regarding need to pay pending honorarium to Shiksha Preraks and District/Block Coordinators in Uttar Pradesh and consider their reinstatement",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "22.12.2026",
+        "title": "Supplementary Demands for Grants � First Batch for 2026-27",
+        "type": "Demands for Grants"
+      },
       {
         "date": "27.07.2026",
         "title": "Regarding need for direct railway connectivity between Sambhal and Delhi",
@@ -515,13 +525,13 @@
       },
       {
         "date": "17.03.2026",
-        "title": "Regarding need to provide direct rail service between Sambhal and Delhi",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways",
+        "type": "Demands for Grants"
       },
       {
         "date": "17.03.2026",
-        "title": "Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways",
-        "type": "Demands for Grants"
+        "title": "Regarding need to provide direct rail service between Sambhal and Delhi",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "17.12.2025",
@@ -590,13 +600,13 @@
       },
       {
         "date": "30.07.2024",
-        "title": "Request to govt to connect the railway line from sambhal to gajraula",
-        "type": "Special Mention"
+        "title": "(i) General Discussion on the Budget�2024-25; (ii) General Discussion on the Budget of Union Territory of Jammu and Kashmir for 2024-25; and (iii) Demands for Grants in respect of Union Territory of Jammu and Kashmir-2024-25.",
+        "type": "Budget (General)"
       },
       {
         "date": "30.07.2024",
-        "title": "(i) General Discussion on the Budget�2024-25; (ii) General Discussion on the Budget of Union Territory of Jammu and Kashmir for 2024-25; and (iii) Demands for Grants in respect of Union Territory of Jammu and Kashmir-2024-25.",
-        "type": "Budget (General)"
+        "title": "Request to govt to connect the railway line from sambhal to gajraula",
+        "type": "Special Mention"
       },
       {
         "date": "25.07.2024",
@@ -610,19 +620,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.8,
-      "value": 24
+      "national_avg": 22.9,
+      "state_avg": 24.1,
+      "value": 26
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
+      "national_avg": 0.7,
+      "state_avg": 0.5,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 90,
-      "value": 123
+      "national_avg": 126,
+      "state_avg": 95,
+      "value": 128
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/zia-ur-rehman"
   },

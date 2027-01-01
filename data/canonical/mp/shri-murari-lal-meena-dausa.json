@@ -389,12 +389,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 96,
       "value": 97
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "Regarding need to include laser, robotic and other surgical procedures in CGHS treatment packages",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "12.08.2026",
         "title": "Regarding need to expedite declaration of results of Tier-II Recruitment Examinations of Kendriya Vidyalaya Sangathan, Navodaya Vidyalaya Samiti and Eklavya Model Residential Schools",
@@ -527,19 +537,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 33.7,
-      "value": 26
+      "national_avg": 22.9,
+      "state_avg": 35.3,
+      "value": 28
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.8,
+      "national_avg": 0.7,
+      "state_avg": 1.6,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 161,
-      "value": 168
+      "national_avg": 126,
+      "state_avg": 170,
+      "value": 174
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/murari-lal-meena"
   },

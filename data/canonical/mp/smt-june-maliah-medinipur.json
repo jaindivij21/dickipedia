@@ -382,12 +382,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 68,
-      "value": 79
+      "value": 80
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
+      {
+        "date": "22.12.2026",
+        "title": "Regarding need to review the draft Prevention of Cruelty to Animals (Control and Supervision of Experiment, Breeding and Trading of Laboratory Animals) Rules, 2026",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "10.08.2026",
         "title": "Regarding need to strengthen child protection and welfare services in the country",
@@ -430,13 +440,13 @@
       },
       {
         "date": "16.03.2026",
-        "title": "Regarding need to put in place a single Statuary National Authority to regulate Adventure Sports and Amusement Ride activities in the country",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways",
+        "type": "Demands for Grants"
       },
       {
         "date": "16.03.2026",
-        "title": "Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways",
-        "type": "Demands for Grants"
+        "title": "Regarding need to put in place a single Statuary National Authority to regulate Adventure Sports and Amusement Ride activities in the country",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "12.03.2026",
@@ -545,19 +555,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 12.6,
-      "value": 31
+      "national_avg": 22.9,
+      "state_avg": 13.5,
+      "value": 33
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": 0.1,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 66,
-      "value": 53
+      "national_avg": 126,
+      "state_avg": 69,
+      "value": 59
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/june-maliah"
   },

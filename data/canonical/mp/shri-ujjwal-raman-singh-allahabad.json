@@ -403,12 +403,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 92,
       "value": 99
     },
     "debate_titles": [
+      {
+        "date": "30.12.2026",
+        "title": "Regarding need to establish national mapping and monitoring system for Himalayan river banks, flood plains, water bodies including glaciers and check illegal constructions therein",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "Carrying capacity of Himalayan pilgrimage sites",
+        "type": "Special Mention"
+      },
       {
         "date": "01.04.2026",
         "title": "Concern over increasing food adulteration in India",
@@ -471,13 +481,13 @@
       },
       {
         "date": "18.03.2025",
-        "title": "Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways",
-        "type": "Budget (General)"
+        "title": "Regarding need to take adequate safety measures for protection of black bucks in Chand Khamaria Wildlife conservation reserve in Uttar Pradesh",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "18.03.2025",
-        "title": "Regarding need to take adequate safety measures for protection of black bucks in Chand Khamaria Wildlife conservation reserve in Uttar Pradesh",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways",
+        "type": "Budget (General)"
       },
       {
         "date": "12.03.2025",
@@ -536,19 +546,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.8,
-      "value": 25
+      "national_avg": 22.9,
+      "state_avg": 24.1,
+      "value": 27
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
-      "value": 0
+      "national_avg": 0.7,
+      "state_avg": 0.5,
+      "value": 1
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 90,
-      "value": 73
+      "national_avg": 126,
+      "state_avg": 95,
+      "value": 78
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/ujjwal-raman-singh"
   },

@@ -415,12 +415,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 87,
       "value": 84
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
       {
         "date": "11.12.2025",
         "title": "Request to run Ambikapur-Hazrat Nizamuddin Express Train No. 22407 bi-weekly to strengthen regional connectivity",
@@ -433,18 +438,18 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 12,
-      "value": 2
+      "national_avg": 22.9,
+      "state_avg": 12.6,
+      "value": 3
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": null,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 144,
+      "national_avg": 126,
+      "state_avg": 150,
       "value": 110
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/chintamani-maharaj"

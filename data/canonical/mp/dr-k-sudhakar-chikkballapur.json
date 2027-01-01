@@ -411,12 +411,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 80,
+      "state_avg": 81,
       "value": 92
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "The National Anti-Doping (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
+      {
+        "date": "29.12.2026",
+        "title": "Regarding need to expedite completion of doubling of the Yelahanka�Chikkaballapur�Kolar railway line alongwith laying of proposed ChikkaballapurPuttaparthi new rail line",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "21.12.2026",
+        "title": "Regarding need to expedite passage and implementation of the Pesticides Management Bill, 2026 to address the problems of farmers in country",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "12.08.2026",
         "title": "Regarding need for a comprehensive and coordinated approach to combat cyber fraud across the country",
@@ -604,19 +619,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 11.7,
-      "value": 37
+      "national_avg": 22.9,
+      "state_avg": 12.3,
+      "value": 40
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": 0.1,
       "value": 2
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 96,
-      "value": 224
+      "national_avg": 126,
+      "state_avg": 102,
+      "value": 244
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar"
   },

@@ -327,12 +327,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 68,
-      "value": 61
+      "value": 63
     },
     "debate_titles": [
+      {
+        "date": "30.12.2026",
+        "title": "Regarding need to address the problems being faced by Murshidabad Centre of Aligarh Muslim University in West Bengal",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "Regarding need to restore minority scholarship schemes with adequate budgetary allocation",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "05.08.2026",
         "title": "Regarding need to issue comprehensive advisories to State Police Departments for safeguarding the Constitutional Rights of minority Communities in the country",
@@ -405,19 +415,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 12.6,
-      "value": 14
+      "national_avg": 22.9,
+      "state_avg": 13.5,
+      "value": 16
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": 0.1,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 66,
-      "value": 100
+      "national_avg": 126,
+      "state_avg": 69,
+      "value": 108
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/pathan-yusuf"
   },

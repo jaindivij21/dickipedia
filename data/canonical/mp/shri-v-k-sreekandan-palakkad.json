@@ -453,12 +453,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 81,
-      "value": 86
+      "value": 87
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "Supply disruption in Lakshadweep",
+        "type": "Special Mention"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "AIIMS for Kerala",
+        "type": "Special Mention"
+      },
       {
         "date": "27.07.2026",
         "title": "Regarding need to establish an Office of Regional Provident Fund Commissioner at Palakkad, Kerala",
@@ -501,12 +511,12 @@
       },
       {
         "date": "30.07.2025",
-        "title": "Regarding the issue of atrocities on minorities in Durg, Chhattisgarh",
+        "title": "Arrest of Nuns in Durg, Chhattisgarh",
         "type": "Special Mention"
       },
       {
         "date": "30.07.2025",
-        "title": "Arrest of Nuns in Durg, Chhattisgarh",
+        "title": "Regarding the issue of atrocities on minorities in Durg, Chhattisgarh",
         "type": "Special Mention"
       },
       {
@@ -626,19 +636,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 34.5,
-      "value": 33
+      "national_avg": 22.9,
+      "state_avg": 37.7,
+      "value": 35
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 1.4,
-      "value": 3
+      "national_avg": 0.7,
+      "state_avg": 2.2,
+      "value": 6
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 141,
-      "value": 165
+      "national_avg": 126,
+      "state_avg": 148,
+      "value": 174
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan"
   },

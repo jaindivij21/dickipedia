@@ -272,12 +272,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 93,
       "value": 93
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
+      {
+        "date": "24.12.2026",
+        "title": "Regarding need to take comprehensive measures to address the problems faced by National Institute of Technology, Nagaland",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "10.08.2026",
         "title": "Regarding need to restore Air India flight services to Assam, Manipur and Nagaland",
@@ -415,17 +430,17 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 27,
-      "value": 27
+      "national_avg": 22.9,
+      "state_avg": 30,
+      "value": 30
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": null,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
+      "national_avg": 126,
       "state_avg": 7,
       "value": 7
     },

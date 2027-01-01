@@ -587,12 +587,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 81,
-      "value": 85
+      "value": 86
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "The Railways (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
+      {
+        "date": "28.12.2026",
+        "title": "Regarding need to launch a National Programme to manage high tide flood risk along coastal regions of country including Keralam",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "Supply disruption in Lakshadweep",
+        "type": "Special Mention"
+      },
       {
         "date": "30.07.2026",
         "title": "Regarding need to review the decision to deposit the Instrument of Acceptance of the WTO Agreement on Fisheries Subsidies and protect the interest of traditional fishermen",
@@ -635,7 +650,7 @@
       },
       {
         "date": "30.07.2025",
-        "title": "Regarding the issue of atrocities on minorities in Durg, Chhattisgarh",
+        "title": "Demand to waive loans for the flood and landslide victims of Wayanad",
         "type": "Special Mention"
       },
       {
@@ -645,7 +660,7 @@
       },
       {
         "date": "30.07.2025",
-        "title": "Demand to waive loans for the flood and landslide victims of Wayanad",
+        "title": "Regarding the issue of atrocities on minorities in Durg, Chhattisgarh",
         "type": "Special Mention"
       },
       {
@@ -665,23 +680,23 @@
       },
       {
         "date": "01.04.2025",
-        "title": "Regarding need to construct underpasses/overbridges on the stretch of National Highway No. 66 from Edappally to Moothakunnam in Kerala",
-        "type": "LS - Matters under (Rule-377)"
-      },
-      {
-        "date": "01.04.2025",
         "title": "Regarding hardships faced by fishermen community",
         "type": "LS - Calling Attention (Rule-197)"
       },
       {
-        "date": "28.03.2025",
-        "title": "Demand for CBI Inquiry and Compensation in AWHO Housing Scam Affecting Army Personnel",
-        "type": "Special Mention"
+        "date": "01.04.2025",
+        "title": "Regarding need to construct underpasses/overbridges on the stretch of National Highway No. 66 from Edappally to Moothakunnam in Kerala",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "28.03.2025",
         "title": "Resolution regarding appropriate measures to regulate airfare in the country",
         "type": "Private Members' Resolutions"
+      },
+      {
+        "date": "28.03.2025",
+        "title": "Demand for CBI Inquiry and Compensation in AWHO Housing Scam Affecting Army Personnel",
+        "type": "Special Mention"
       },
       {
         "date": "26.03.2025",
@@ -710,7 +725,7 @@
       },
       {
         "date": "10.03.2025",
-        "title": "Request for Better Wages, Recognition, and Social Security for ASHA Workers",
+        "title": "Request for Minimum Wages and Social Security for ASHA Workers",
         "type": "Special Mention"
       },
       {
@@ -720,7 +735,7 @@
       },
       {
         "date": "10.03.2025",
-        "title": "Request for Minimum Wages and Social Security for ASHA Workers",
+        "title": "Request for Better Wages, Recognition, and Social Security for ASHA Workers",
         "type": "Special Mention"
       },
       {
@@ -730,13 +745,13 @@
       },
       {
         "date": "11.02.2025",
-        "title": "Discussion on The Union Budget � 2025-2026",
-        "type": "Budget (General)"
+        "title": "Urgent Request to Stop Offshore Sand Mining to Protect Fishermen and Coastal Ecosystem",
+        "type": "Special Mention"
       },
       {
         "date": "11.02.2025",
-        "title": "Urgent Request to Stop Offshore Sand Mining to Protect Fishermen and Coastal Ecosystem",
-        "type": "Special Mention"
+        "title": "Discussion on The Union Budget � 2025-2026",
+        "type": "Budget (General)"
       },
       {
         "date": "04.02.2025",
@@ -795,13 +810,13 @@
       },
       {
         "date": "30.07.2024",
-        "title": "Regarding Construction of a six lane elevated Highway on NH 66 (Kasargod � Thiruvananthapuram",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Regarding Landslide incident in Wayanad District, Kerala",
+        "type": "Submissions by Members"
       },
       {
         "date": "30.07.2024",
-        "title": "Regarding Landslide incident in Wayanad District, Kerala",
-        "type": "Submissions by Members"
+        "title": "Regarding Construction of a six lane elevated Highway on NH 66 (Kasargod � Thiruvananthapuram",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "29.07.2024",
@@ -825,19 +840,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 34.5,
-      "value": 46
+      "national_avg": 22.9,
+      "state_avg": 37.7,
+      "value": 49
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 1.4,
-      "value": 3
+      "national_avg": 0.7,
+      "state_avg": 2.2,
+      "value": 6
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 141,
-      "value": 125
+      "national_avg": 126,
+      "state_avg": 148,
+      "value": 131
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/hibi-eden"
   },

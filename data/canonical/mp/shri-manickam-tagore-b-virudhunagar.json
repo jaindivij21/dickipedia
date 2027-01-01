@@ -387,12 +387,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 80,
       "value": 88
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "Opposition to Mekedatu dam",
+        "type": "Special Mention"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "Mekedatu survey drilling",
+        "type": "Special Mention"
+      },
+      {
+        "date": "21.12.2026",
+        "title": "Regarding need to accord priority for completion of Madurai�Aruppukkottai�Tuticorin New broad-gauge railway line in Tamil Nadu",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "10.08.2026",
         "title": "Regarding need to establish an International Export Market hub in Sivakasi, Tamil Nadu",
@@ -435,13 +450,13 @@
       },
       {
         "date": "04.12.2025",
-        "title": "Regarding need to declare Madurai Airport in Tamil Nadu as a Point of Call and grant international status to it",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Request for Comprehensive Review of NEET and Action Against the Coaching�Dummy School Nexus",
+        "type": "Special Mention"
       },
       {
         "date": "04.12.2025",
-        "title": "Request for Comprehensive Review of NEET and Action Against the Coaching�Dummy School Nexus",
-        "type": "Special Mention"
+        "title": "Regarding need to declare Madurai Airport in Tamil Nadu as a Point of Call and grant international status to it",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "11.08.2025",
@@ -480,12 +495,12 @@
       },
       {
         "date": "25.03.2025",
-        "title": "Request for Timely Release of Pending MGREGA Funds for Tamil Nadu",
+        "title": "Request for Discussion on Judicial Accountability and Transparency Following Alleged Incident Involving Delhi High Court Judge",
         "type": "Special Mention"
       },
       {
         "date": "25.03.2025",
-        "title": "Request for Discussion on Judicial Accountability and Transparency Following Alleged Incident Involving Delhi High Court Judge",
+        "title": "Request for Timely Release of Pending MGREGA Funds for Tamil Nadu",
         "type": "Special Mention"
       },
       {
@@ -515,12 +530,12 @@
       },
       {
         "date": "10.03.2025",
-        "title": "Request to Address Misleading Statements on PM SHRI Scheme and Protect Federal Rights in Education",
+        "title": "Request that the total voter list should be thoroughly revised and the Election Commission should answer to the Country",
         "type": "Special Mention"
       },
       {
         "date": "10.03.2025",
-        "title": "Request that the total voter list should be thoroughly revised and the Election Commission should answer to the Country",
+        "title": "Request to Address Misleading Statements on PM SHRI Scheme and Protect Federal Rights in Education",
         "type": "Special Mention"
       },
       {
@@ -530,17 +545,17 @@
       },
       {
         "date": "11.02.2025",
-        "title": "Urgent Appeal to Resolve Fishermen Detention and Attacks by Sri Lankan Navy",
-        "type": "Special Mention"
-      },
-      {
-        "date": "11.02.2025",
         "title": "Request for Rollback of Over-Centralised UGC-2025 Draft Regulations",
         "type": "Special Mention"
       },
       {
         "date": "11.02.2025",
         "title": "Urgent Need for Enhanced Safety Measures for Women Passengers in Trains",
+        "type": "Special Mention"
+      },
+      {
+        "date": "11.02.2025",
+        "title": "Urgent Appeal to Resolve Fishermen Detention and Attacks by Sri Lankan Navy",
         "type": "Special Mention"
       },
       {
@@ -640,19 +655,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 25.6,
-      "value": 49
+      "national_avg": 22.9,
+      "state_avg": 26.9,
+      "value": 52
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.6,
-      "value": 3
+      "national_avg": 0.7,
+      "state_avg": 1.1,
+      "value": 5
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 132,
-      "value": 170
+      "national_avg": 126,
+      "state_avg": 139,
+      "value": 177
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/manickam-tagore-b"
   },

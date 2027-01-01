@@ -408,12 +408,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 96,
       "value": 99
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "The National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "01.04.2026",
         "title": "The Jan Vishwas (Amendment of Provisions) Bill, 2026",
@@ -436,18 +441,18 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 20.2,
-      "value": 4
+      "national_avg": 22.9,
+      "state_avg": 21,
+      "value": 5
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": 0.5,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 172,
+      "national_avg": 126,
+      "state_avg": 181,
       "value": 40
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/praveen-khandelwal"

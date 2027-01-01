@@ -489,12 +489,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
+      "state_avg": 85,
       "value": 96
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "Law and order in Mumbai",
+        "type": "Special Mention"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "i) The Central Goods and Services Tax (Amendment) Bill, 2026; ii) The Integrated Goods and Services Tax (Amendment) Bill, 2026; and iii) The Union Territory Goods and Services Tax (Amendment) Bill, 2026.",
+        "type": "Government Bills"
+      },
+      {
+        "date": "21.12.2026",
+        "title": "Regarding CBI probe into the death of a student of IIT Bombay on 18th September 2026 and disbursement of post-matric scholarships to SC/ST students",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "06.08.2026",
         "title": "Regarding payment of pending arrears and restoration of retirement benefits to retired employees of Air India",
@@ -607,12 +622,12 @@
       },
       {
         "date": "25.03.2025",
-        "title": "Urgent Action on Mismanagement and Exploitative Practices of Torrent Power Company in Bhiwandi",
+        "title": "Inclusion of Koliwadas and Gaonthaans in Mumbai Development Plan and Protection from Slum Rehabilitation Scheme",
         "type": "Special Mention"
       },
       {
         "date": "25.03.2025",
-        "title": "Inclusion of Koliwadas and Gaonthaans in Mumbai Development Plan and Protection from Slum Rehabilitation Scheme",
+        "title": "Urgent Action on Mismanagement and Exploitative Practices of Torrent Power Company in Bhiwandi",
         "type": "Special Mention"
       },
       {
@@ -742,19 +757,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 32,
-      "value": 49
+      "national_avg": 22.9,
+      "state_avg": 34.1,
+      "value": 52
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.9,
-      "value": 0
+      "national_avg": 0.7,
+      "state_avg": 1.6,
+      "value": 3
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 181,
-      "value": 257
+      "national_avg": 126,
+      "state_avg": 190,
+      "value": 265
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/gaikwad-varsha-eknath"
   },

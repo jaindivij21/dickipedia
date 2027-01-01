@@ -348,12 +348,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
+      "state_avg": 85,
       "value": 97
     },
     "debate_titles": [
+      {
+        "date": "30.12.2026",
+        "title": "Regarding need to conduct an enquiry into alleged irregularities in Fagne-Maharashtra and Gujarat four-laning project of NH-53",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "07.08.2026",
         "title": "Regarding need to expedite interlinking of Narmada and Tapi rivers along with implementation of Jalola dam project to address water crisis in Nandurbar, Maharashtra",
@@ -376,8 +391,8 @@
       },
       {
         "date": "27.03.2026",
-        "title": "Demand for Establishment of a Papaya Processing Park in Nandurbar to Ensure Fair Prices for Farmers",
-        "type": "Special Mention"
+        "title": "The Insolvency and Bankruptcy Code (Amendment) Bill, 2025",
+        "type": "Government Bills"
       },
       {
         "date": "27.03.2026",
@@ -386,8 +401,8 @@
       },
       {
         "date": "27.03.2026",
-        "title": "The Insolvency and Bankruptcy Code (Amendment) Bill, 2025",
-        "type": "Government Bills"
+        "title": "Demand for Establishment of a Papaya Processing Park in Nandurbar to Ensure Fair Prices for Farmers",
+        "type": "Special Mention"
       },
       {
         "date": "25.03.2026",
@@ -501,13 +516,13 @@
       },
       {
         "date": "17.03.2025",
-        "title": "Request to Address Increasing Racial Discrimination Against Indian Citizens Abroad",
-        "type": "Special Mention"
+        "title": "Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways",
+        "type": "Budget (General)"
       },
       {
         "date": "17.03.2025",
-        "title": "Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways",
-        "type": "Budget (General)"
+        "title": "Request to Address Increasing Racial Discrimination Against Indian Citizens Abroad",
+        "type": "Special Mention"
       },
       {
         "date": "12.03.2025",
@@ -611,19 +626,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 32,
-      "value": 51
+      "national_avg": 22.9,
+      "state_avg": 34.1,
+      "value": 54
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.9,
-      "value": 2
+      "national_avg": 0.7,
+      "state_avg": 1.6,
+      "value": 5
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 181,
-      "value": 156
+      "national_avg": 126,
+      "state_avg": 190,
+      "value": 161
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/adv-gowaal-kagada-padavi"
   },

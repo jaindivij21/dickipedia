@@ -324,12 +324,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 89,
       "value": 96
     },
     "debate_titles": [
+      {
+        "date": "22.12.2026",
+        "title": "Regarding need to construct ROB at railway level crossings Nos. 17A and 66 in Samastipur district, Bihar to ensure safe and smooth traffic movement",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "22.12.2026",
+        "title": "Supplementary Demands for Grants � First Batch for 2026-27",
+        "type": "Demands for Grants"
+      },
       {
         "date": "11.08.2026",
         "title": "Regarding need to run the proposed Danapur Saharsa Express train via Hasanpur - Rosera- Samastipur",
@@ -532,19 +542,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.9,
-      "value": 40
+      "national_avg": 22.9,
+      "state_avg": 24.3,
+      "value": 42
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.6,
+      "national_avg": 0.7,
+      "state_avg": 0.8,
       "value": 3
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 104,
-      "value": 227
+      "national_avg": 126,
+      "state_avg": 110,
+      "value": 237
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/shambhavi"
   },

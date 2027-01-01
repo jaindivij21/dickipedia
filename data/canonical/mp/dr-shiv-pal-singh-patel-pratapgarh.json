@@ -384,12 +384,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 92,
-      "value": 84
+      "value": 85
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Special survey of all government schools; fill teacher posts; improve infrastructure; time-bound plan for computers, internet and smart classes.",
+        "type": "Special Mention"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "i) The Central Goods and Services Tax (Amendment) Bill, 2026; ii) The Integrated Goods and Services Tax (Amendment) Bill, 2026; and iii) The Union Territory Goods and Services Tax (Amendment) Bill, 2026.",
+        "type": "Government Bills"
+      },
       {
         "date": "22.07.2026",
         "title": "Regarding construction of railway underpass/ flyover in Pratapgarh Parliamentary Constituency, Uttar Pradesh",
@@ -452,18 +462,18 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.8,
-      "value": 12
+      "national_avg": 22.9,
+      "state_avg": 24.1,
+      "value": 14
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
-      "value": 0
+      "national_avg": 0.7,
+      "state_avg": 0.5,
+      "value": 1
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 90,
+      "national_avg": 126,
+      "state_avg": 95,
       "value": 2
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/shiv-pal-singh-patel-dr-s-p-singh"

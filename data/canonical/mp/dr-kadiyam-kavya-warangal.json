@@ -343,12 +343,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
+      "state_avg": 85,
       "value": 90
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "The Railways (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "05.08.2026",
         "title": "Regarding need to set up Mega Leather Park in Station Ghanpur, Jangaon District, Telangana",
@@ -376,13 +381,13 @@
       },
       {
         "date": "27.03.2026",
-        "title": "Opposed the introduction of The Jan Vishwas (Amendment of Provisions) Bill, 2026",
-        "type": "Government Bills"
+        "title": "Request for Nationwide Ban on Paraquat Dichloride Herbicide in India",
+        "type": "Special Mention"
       },
       {
         "date": "27.03.2026",
-        "title": "Request for Nationwide Ban on Paraquat Dichloride Herbicide in India",
-        "type": "Special Mention"
+        "title": "Opposed the introduction of The Jan Vishwas (Amendment of Provisions) Bill, 2026",
+        "type": "Government Bills"
       },
       {
         "date": "25.03.2026",
@@ -436,19 +441,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 16.2,
-      "value": 17
+      "national_avg": 22.9,
+      "state_avg": 18.1,
+      "value": 18
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.1,
-      "value": 2
+      "national_avg": 0.7,
+      "state_avg": 0.3,
+      "value": 5
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 123,
-      "value": 106
+      "national_avg": 126,
+      "state_avg": 129,
+      "value": 111
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/kadiyam-kavya"
   },

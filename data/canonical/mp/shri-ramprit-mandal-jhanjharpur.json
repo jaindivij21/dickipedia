@@ -303,12 +303,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 89,
       "value": 94
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "The National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "24.03.2026",
         "title": "The Finance Bill, 2026",
@@ -381,19 +386,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.9,
-      "value": 14
+      "national_avg": 22.9,
+      "state_avg": 24.3,
+      "value": 15
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.6,
+      "national_avg": 0.7,
+      "state_avg": 0.8,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 104,
-      "value": 112
+      "national_avg": 126,
+      "state_avg": 110,
+      "value": 117
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/ramprit-mandal"
   },

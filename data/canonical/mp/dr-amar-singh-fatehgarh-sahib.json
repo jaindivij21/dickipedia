@@ -332,12 +332,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 70,
-      "value": 97
+      "state_avg": 69,
+      "value": 98
     },
     "debate_titles": [
+      {
+        "date": "22.12.2026",
+        "title": "Supplementary Demands for Grants � First Batch for 2026-27",
+        "type": "Demands for Grants"
+      },
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "30.07.2026",
         "title": "Regarding need to start flight services from Halwara airport, Punjab to various domestic and international destinations",
@@ -410,13 +420,13 @@
       },
       {
         "date": "06.08.2024",
-        "title": "Request to govt provide due payment to the MNREGA labourers and increased the number of days to at least 150 and labourers should get at least 450 to 500 rupees per day and only deserving people should be enrolled as labourers under this scheme",
-        "type": "Special Mention"
+        "title": "The Finance (No.2) Bill, 2024",
+        "type": "Government Bills"
       },
       {
         "date": "06.08.2024",
-        "title": "The Finance (No.2) Bill, 2024",
-        "type": "Government Bills"
+        "title": "Request to govt provide due payment to the MNREGA labourers and increased the number of days to at least 150 and labourers should get at least 450 to 500 rupees per day and only deserving people should be enrolled as labourers under this scheme",
+        "type": "Special Mention"
       },
       {
         "date": "01.08.2024",
@@ -435,19 +445,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 15.4,
-      "value": 19
+      "national_avg": 22.9,
+      "state_avg": 16.3,
+      "value": 21
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.2,
+      "national_avg": 0.7,
+      "state_avg": 0.3,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 72,
-      "value": 151
+      "national_avg": 126,
+      "state_avg": 75,
+      "value": 154
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/amar-singh"
   },

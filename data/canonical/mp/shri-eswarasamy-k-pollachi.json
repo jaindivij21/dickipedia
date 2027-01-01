@@ -369,12 +369,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 80,
       "value": 83
     },
     "debate_titles": [
+      {
+        "date": "30.12.2026",
+        "title": "Regarding urgent welfare measures including fair remuneration and insurance coverage for ASHA workers across the Country",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "04.12.2025",
         "title": "Regarding need to fix MRP of Generic medicines at affordable rates",
@@ -397,12 +402,12 @@
       },
       {
         "date": "21.03.2025",
-        "title": "Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers Welfare",
+        "title": "Discussion on the Demands for Grants Nos. 62 and 63 under the control of the Ministry of Jal Shakti",
         "type": "Budget (General)"
       },
       {
         "date": "21.03.2025",
-        "title": "Discussion on the Demands for Grants Nos. 62 and 63 under the control of the Ministry of Jal Shakti",
+        "title": "Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers Welfare",
         "type": "Budget (General)"
       },
       {
@@ -472,19 +477,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 25.6,
-      "value": 19
+      "national_avg": 22.9,
+      "state_avg": 26.9,
+      "value": 20
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.6,
+      "national_avg": 0.7,
+      "state_avg": 1.1,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 132,
-      "value": 143
+      "national_avg": 126,
+      "state_avg": 139,
+      "value": 151
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/eswarasamy-k"
   },

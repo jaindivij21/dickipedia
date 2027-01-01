@@ -1999,12 +1999,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 81,
-      "value": 81
+      "value": 80
     },
     "debate_titles": [
+      {
+        "date": "30.12.2026",
+        "title": "Regarding need to expedite establishment of High Altitude Training Centre under Khelo India Scheme in Munnar, Keralam",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "29.12.2026",
+        "title": "The National Anti-Doping (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "12.08.2026",
         "title": "Regarding need to launch a nationwide antinarcotics campaign to curb trafficking and abuse of synthetic substances across the country",
@@ -2077,22 +2087,22 @@
       },
       {
         "date": "30.07.2025",
-        "title": "Regarding the issue of atrocities on minorities in Durg, Chhattisgarh",
-        "type": "Special Mention"
-      },
-      {
-        "date": "30.07.2025",
-        "title": "Issue of National Highway development in Idukki",
-        "type": "Special Mention"
-      },
-      {
-        "date": "30.07.2025",
         "title": "Demand to waive loans for the flood and landslide victims of Wayanad",
         "type": "Special Mention"
       },
       {
         "date": "30.07.2025",
         "title": "Arrest of Nuns in Durg, Chhattisgarh",
+        "type": "Special Mention"
+      },
+      {
+        "date": "30.07.2025",
+        "title": "Regarding the issue of atrocities on minorities in Durg, Chhattisgarh",
+        "type": "Special Mention"
+      },
+      {
+        "date": "30.07.2025",
+        "title": "Issue of National Highway development in Idukki",
         "type": "Special Mention"
       },
       {
@@ -2112,13 +2122,13 @@
       },
       {
         "date": "28.03.2025",
-        "title": "Resolution regarding appropriate measures to regulate airfare in the country",
-        "type": "Private Members' Resolutions"
+        "title": "Regarding need to establish a Human-Wildlife Conflict Mitigation and Resource Utilization Framework",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "28.03.2025",
-        "title": "Regarding need to establish a Human-Wildlife Conflict Mitigation and Resource Utilization Framework",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Resolution regarding appropriate measures to regulate airfare in the country",
+        "type": "Private Members' Resolutions"
       },
       {
         "date": "25.03.2025",
@@ -2147,12 +2157,12 @@
       },
       {
         "date": "10.03.2025",
-        "title": "Request for Uniform Remuneration, Retirement Benefits, and Resolution of ASHA Workers' Agitation",
+        "title": "Request for Better Wages, Recognition, and Social Security for ASHA Workers",
         "type": "Special Mention"
       },
       {
         "date": "10.03.2025",
-        "title": "Request for Better Wages, Recognition, and Social Security for ASHA Workers",
+        "title": "Request for Uniform Remuneration, Retirement Benefits, and Resolution of ASHA Workers' Agitation",
         "type": "Special Mention"
       },
       {
@@ -2252,19 +2262,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 34.5,
-      "value": 49
+      "national_avg": 22.9,
+      "state_avg": 37.7,
+      "value": 51
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 1.4,
-      "value": 3
+      "national_avg": 0.7,
+      "state_avg": 2.2,
+      "value": 6
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 141,
-      "value": 170
+      "national_avg": 126,
+      "state_avg": 148,
+      "value": 180
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/dean-kuriakose"
   },

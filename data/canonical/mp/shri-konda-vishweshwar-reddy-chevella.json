@@ -533,12 +533,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
+      "state_avg": 85,
       "value": 94
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "i) The Central Goods and Services Tax (Amendment) Bill, 2026; ii) The Integrated Goods and Services Tax (Amendment) Bill, 2026; and iii) The Union Territory Goods and Services Tax (Amendment) Bill, 2026.",
+        "type": "Government Bills"
+      },
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "12.08.2026",
         "title": "Regarding need to rationalise the GST rate on insurance premiums of livestocks",
@@ -596,19 +606,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 16.2,
-      "value": 11
+      "national_avg": 22.9,
+      "state_avg": 18.1,
+      "value": 13
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.1,
+      "national_avg": 0.7,
+      "state_avg": 0.3,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 123,
-      "value": 72
+      "national_avg": 126,
+      "state_avg": 129,
+      "value": 77
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/konda-vishweshwar-reddy"
   },

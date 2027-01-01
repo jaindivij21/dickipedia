@@ -472,12 +472,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 84,
-      "value": 81
+      "value": 82
     },
     "debate_titles": [
+      {
+        "date": "30.12.2026",
+        "title": "Regarding need for a comprehensive legal framework to deal with adultery for protection of spouses and children",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "05.08.2026",
         "title": "Regarding need to undertake comprehensive measures for Tel and Ong river linking and lift irrigation projects in Western Odisha",
@@ -670,19 +675,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 25.5,
-      "value": 38
+      "national_avg": 22.9,
+      "state_avg": 26.4,
+      "value": 39
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
+      "national_avg": 0.7,
+      "state_avg": 0.6,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 139,
-      "value": 105
+      "national_avg": 126,
+      "state_avg": 145,
+      "value": 108
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/sangeeta-kumari-singh-deo"
   },

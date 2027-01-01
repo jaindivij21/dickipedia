@@ -426,12 +426,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
+      "state_avg": 85,
       "value": 88
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
+      {
+        "date": "28.12.2026",
+        "title": "Regarding need to cancel the proposed pumped storage hydro-electric project in Melghat, Maharashtra",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "11.08.2026",
         "title": "Regarding need for comprehensive study before implementing the provision of sub-categrisation of Scheduled Castes in Maharashtra",
@@ -519,13 +529,13 @@
       },
       {
         "date": "30.07.2025",
-        "title": "Demand for Farm Loan Waiver to Prevent Farmer Suicides in Maharashtra",
-        "type": "Special Mention"
+        "title": "Regarding farmers suicides in Amravati and Yavatmal districts in Maharashtra",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "30.07.2025",
-        "title": "Regarding farmers suicides in Amravati and Yavatmal districts in Maharashtra",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Demand for Farm Loan Waiver to Prevent Farmer Suicides in Maharashtra",
+        "type": "Special Mention"
       },
       {
         "date": "03.04.2025",
@@ -574,19 +584,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 32,
-      "value": 28
+      "national_avg": 22.9,
+      "state_avg": 34.1,
+      "value": 30
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.9,
+      "national_avg": 0.7,
+      "state_avg": 1.6,
       "value": 1
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 181,
-      "value": 143
+      "national_avg": 126,
+      "state_avg": 190,
+      "value": 157
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/balwant-baswant-wankhade"
   },

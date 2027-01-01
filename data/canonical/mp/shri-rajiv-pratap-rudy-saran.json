@@ -401,12 +401,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 89,
-      "value": 97
+      "value": 98
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Government to identify such companies and take strict action",
+        "type": "Special Mention"
+      },
+      {
+        "date": "28.12.2026",
+        "title": "Regarding need to regulate excessive housing loan interest rates to ensure credit facility to low-income borrowers",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "22.12.2026",
+        "title": "Regarding need to enhance financial assistance under SDRF and NDRF as per revised housing relief norms for rehabilitation of flood affected families.",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "11.08.2026",
         "title": "Regarding need to establish Trauma Centres along NH-31 and other National Highways in Saran District, Bihar to ensure timely help to accident victims",
@@ -474,13 +489,13 @@
       },
       {
         "date": "30.07.2025",
-        "title": "Regarding need for stringent action to curb illegal mining and construction activities in Raiwala-Bhogpur region of Haridwar district, Uttarakhand",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Demand to Posthumously Confer a National Civilian Honour on Bhikhari Thakur, the Shakespeare of Bhojpuri",
+        "type": "Special Mention"
       },
       {
         "date": "30.07.2025",
-        "title": "Demand to Posthumously Confer a National Civilian Honour on Bhikhari Thakur, the Shakespeare of Bhojpuri",
-        "type": "Special Mention"
+        "title": "Regarding need for stringent action to curb illegal mining and construction activities in Raiwala-Bhogpur region of Haridwar district, Uttarakhand",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "24.07.2025",
@@ -549,19 +564,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.9,
-      "value": 28
+      "national_avg": 22.9,
+      "state_avg": 24.3,
+      "value": 31
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.6,
+      "national_avg": 0.7,
+      "state_avg": 0.8,
       "value": 5
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 104,
-      "value": 133
+      "national_avg": 126,
+      "state_avg": 110,
+      "value": 141
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/rajiv-pratap-rudy"
   },

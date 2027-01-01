@@ -414,12 +414,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 70,
-      "value": 53
+      "state_avg": 69,
+      "value": 51
     },
     "debate_titles": [
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "17.04.2026",
         "title": "The Constitution (131st Amendment) Bill, 2026. ii) The Union Territories Laws (Amendment) Bill, 2026. iii) The Delimitation Bill, 2026.",
@@ -457,18 +462,18 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 15.4,
-      "value": 7
+      "national_avg": 22.9,
+      "state_avg": 16.3,
+      "value": 8
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.2,
+      "national_avg": 0.7,
+      "state_avg": 0.3,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 72,
+      "national_avg": 126,
+      "state_avg": 75,
       "value": 51
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/raj-kumar-chabbewal"

@@ -287,12 +287,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 80,
       "value": 90
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Sanction an FCI godown, a CWC warehouse and a cold storage and cold chain facility under the Agriculture Infrastructure Fund.",
+        "type": "Special Mention"
+      },
+      {
+        "date": "29.12.2026",
+        "title": "The National Anti-Doping (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
+      {
+        "date": "22.12.2026",
+        "title": "Regarding need to expand modern post harvest infrastructure to empower acid lime and horticultural farmers in Tenkasi District, Tamil Nadu",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "22.07.2026",
         "title": "Regarding need to develop Podhigai Malai and Thenkasi Eco & Nature Tourism trial in Tamil Nadu as tourist destinations",
@@ -395,19 +410,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 25.6,
-      "value": 20
+      "national_avg": 22.9,
+      "state_avg": 26.9,
+      "value": 23
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.6,
+      "national_avg": 0.7,
+      "state_avg": 1.1,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 132,
-      "value": 64
+      "national_avg": 126,
+      "state_avg": 139,
+      "value": 74
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/dr-rani-sri-kumar"
   },

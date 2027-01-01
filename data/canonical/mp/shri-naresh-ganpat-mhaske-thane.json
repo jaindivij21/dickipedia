@@ -420,12 +420,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
+      "state_avg": 85,
       "value": 97
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Permit sports sites only after all rules, medical facilities and trained staff are in place; strict government action.",
+        "type": "Special Mention"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "Maharashtra-Karnataka border dispute",
+        "type": "Special Mention"
+      },
       {
         "date": "04.08.2026",
         "title": "Regarding need to take adequate measures to strengthen passenger safety in Mumbai-Thane Suburban railway network",
@@ -488,13 +498,13 @@
       },
       {
         "date": "04.12.2025",
-        "title": "The Health Security Se National Security Cess Bill, 2025",
-        "type": "Government Bills"
+        "title": "Request for Immediate Completion of the New Thane�Mulund Railway Station by the Ministry of Railways",
+        "type": "Special Mention"
       },
       {
         "date": "04.12.2025",
-        "title": "Request for Immediate Completion of the New Thane�Mulund Railway Station by the Ministry of Railways",
-        "type": "Special Mention"
+        "title": "The Health Security Se National Security Cess Bill, 2025",
+        "type": "Government Bills"
       },
       {
         "date": "30.07.2025",
@@ -563,12 +573,12 @@
       },
       {
         "date": "11.02.2025",
-        "title": "Urgent Need for Strict Regulation and Censorship on Social Media, Broadcast, and OTT Platforms",
+        "title": "Request for Establishing a Central University for Marathi Language Development and Research",
         "type": "Special Mention"
       },
       {
         "date": "11.02.2025",
-        "title": "Request for Establishing a Central University for Marathi Language Development and Research",
+        "title": "Urgent Need for Strict Regulation and Censorship on Social Media, Broadcast, and OTT Platforms",
         "type": "Special Mention"
       },
       {
@@ -678,19 +688,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 32,
-      "value": 50
+      "national_avg": 22.9,
+      "state_avg": 34.1,
+      "value": 52
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.9,
-      "value": 0
+      "national_avg": 0.7,
+      "state_avg": 1.6,
+      "value": 3
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 181,
-      "value": 264
+      "national_avg": 126,
+      "state_avg": 190,
+      "value": 279
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/naresh-ganpat-mhaske"
   },

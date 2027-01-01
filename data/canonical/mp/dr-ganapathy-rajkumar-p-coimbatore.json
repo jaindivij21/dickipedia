@@ -423,12 +423,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 80,
       "value": 91
     },
     "debate_titles": [
+      {
+        "date": "24.12.2026",
+        "title": "Regarding need to establish an AIIMS in Coimbatore, Tamil Nadu",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "23.03.2026",
         "title": "Concern Over Minimum Balance Penalties Charged by Private Sector Banks",
@@ -501,19 +506,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 25.6,
-      "value": 14
+      "national_avg": 22.9,
+      "state_avg": 26.9,
+      "value": 15
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.6,
+      "national_avg": 0.7,
+      "state_avg": 1.1,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 132,
-      "value": 134
+      "national_avg": 126,
+      "state_avg": 139,
+      "value": 142
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/ganapathy-rajkumar-p"
   },

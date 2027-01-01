@@ -334,12 +334,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 92,
       "value": 96
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "The National Anti-Doping (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "05.08.2026",
         "title": "Regarding need to strengthen national action plan for effective control of air pollution and improvement of air quality",
@@ -502,19 +507,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.8,
-      "value": 32
+      "national_avg": 22.9,
+      "state_avg": 24.1,
+      "value": 33
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
+      "national_avg": 0.7,
+      "state_avg": 0.5,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 90,
-      "value": 183
+      "national_avg": 126,
+      "state_avg": 95,
+      "value": 193
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/arun-govil"
   },

@@ -410,12 +410,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 92,
       "value": 100
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "The Railways (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
       {
         "date": "12.08.2026",
         "title": "Regarding need for extension of Delhi metro rail service from Shahdara to Jawahar Nagar - Loni - Loni border Khekra in Baghpat, Uttar Pradesh",
@@ -453,13 +463,13 @@
       },
       {
         "date": "18.03.2026",
-        "title": "Regarding need to establish a Research Centre of Sugarcane Breeding Institute in Bagpat, Uttar Pradesh",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers Welfare",
+        "type": "Demands for Grants"
       },
       {
         "date": "18.03.2026",
-        "title": "Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers Welfare",
-        "type": "Demands for Grants"
+        "title": "Regarding need to establish a Research Centre of Sugarcane Breeding Institute in Bagpat, Uttar Pradesh",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "17.03.2026",
@@ -493,13 +503,13 @@
       },
       {
         "date": "04.12.2025",
-        "title": "The Health Security Se National Security Cess Bill, 2025",
-        "type": "Government Bills"
+        "title": "Request for Establishment of an Advanced Trauma Centre on the Delhi�Dehradun National Highway",
+        "type": "Special Mention"
       },
       {
         "date": "04.12.2025",
-        "title": "Request for Establishment of an Advanced Trauma Centre on the Delhi�Dehradun National Highway",
-        "type": "Special Mention"
+        "title": "The Health Security Se National Security Cess Bill, 2025",
+        "type": "Government Bills"
       },
       {
         "date": "03.12.2025",
@@ -583,12 +593,12 @@
       },
       {
         "date": "09.08.2024",
-        "title": "Request to govt. that the proposed national highway from dabwali to panipat should be further connected to ganga express in meerut via chhaprauli, baraut, barnawa from panipat",
+        "title": "Demand from govt. to ensure participation of the regional panchayat member of our country, their participation should be ensured in the proposal of MNREGA, or finance commission and they should be given an honorarium",
         "type": "Special Mention"
       },
       {
         "date": "09.08.2024",
-        "title": "Demand from govt. to ensure participation of the regional panchayat member of our country, their participation should be ensured in the proposal of MNREGA, or finance commission and they should be given an honorarium",
+        "title": "Request to govt. that the proposed national highway from dabwali to panipat should be further connected to ganga express in meerut via chhaprauli, baraut, barnawa from panipat",
         "type": "Special Mention"
       },
       {
@@ -608,13 +618,13 @@
       },
       {
         "date": "01.08.2024",
-        "title": "Discussion on the Demands for Grants Nos. 25 and 26 under the control of the Ministry of Education",
-        "type": "Budget (General)"
+        "title": "Regarding need to include Baghpat district in Khelo India Programme and accord permission for construction of a stadium",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "01.08.2024",
-        "title": "Regarding need to include Baghpat district in Khelo India Programme and accord permission for construction of a stadium",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Discussion on the Demands for Grants Nos. 25 and 26 under the control of the Ministry of Education",
+        "type": "Budget (General)"
       },
       {
         "date": "31.07.2024",
@@ -628,19 +638,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.8,
-      "value": 42
+      "national_avg": 22.9,
+      "state_avg": 24.1,
+      "value": 44
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
+      "national_avg": 0.7,
+      "state_avg": 0.5,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 90,
-      "value": 109
+      "national_avg": 126,
+      "state_avg": 95,
+      "value": 113
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/dr-rajkumar-sangwan"
   },

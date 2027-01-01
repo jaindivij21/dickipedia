@@ -490,12 +490,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 90,
       "value": 92
     },
     "debate_titles": [
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "28.07.2026",
         "title": "The Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026",
@@ -508,8 +513,8 @@
       },
       {
         "date": "27.03.2026",
-        "title": "Regarding need to promote Fisheries by utilizing the potential water resources of Govind Sagar and Maharana Pratap Sagar reservoirs in Hamirpur Parliamentary Constituency, Himachal Pradesh",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Issue Related to Safety Regulation of Paragliding and Adventure Air Sports in Himachal Pradesh",
+        "type": "Special Mention"
       },
       {
         "date": "27.03.2026",
@@ -518,8 +523,8 @@
       },
       {
         "date": "27.03.2026",
-        "title": "Issue Related to Safety Regulation of Paragliding and Adventure Air Sports in Himachal Pradesh",
-        "type": "Special Mention"
+        "title": "Regarding need to promote Fisheries by utilizing the potential water resources of Govind Sagar and Maharana Pratap Sagar reservoirs in Hamirpur Parliamentary Constituency, Himachal Pradesh",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "25.03.2026",
@@ -678,19 +683,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 24.5,
-      "value": 36
+      "national_avg": 22.9,
+      "state_avg": 25,
+      "value": 37
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": null,
-      "value": 0
+      "national_avg": 0.7,
+      "state_avg": 0.8,
+      "value": 3
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 166,
-      "value": 182
+      "national_avg": 126,
+      "state_avg": 173,
+      "value": 191
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/anurag-singh-thakur"
   },

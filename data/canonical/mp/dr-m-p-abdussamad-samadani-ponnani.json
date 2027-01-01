@@ -387,12 +387,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 81,
       "value": 80
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Regarding need for stringent punitive measures to curb allegedly rising incidents of mob lynching in the country",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
       {
         "date": "05.08.2026",
         "title": "Regarding need to ensure protection of academic ecosystem in Maulana Muhammad Ali Jauhar University in Rampur, Uttar Pradesh",
@@ -505,19 +515,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 34.5,
-      "value": 22
+      "national_avg": 22.9,
+      "state_avg": 37.7,
+      "value": 24
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 1.4,
+      "national_avg": 0.7,
+      "state_avg": 2.2,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 141,
-      "value": 129
+      "national_avg": 126,
+      "state_avg": 148,
+      "value": 136
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani"
   },

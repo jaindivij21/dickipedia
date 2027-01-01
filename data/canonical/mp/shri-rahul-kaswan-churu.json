@@ -378,12 +378,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 96,
       "value": 98
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "Supply disruption in Lakshadweep",
+        "type": "Special Mention"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "The National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "12.08.2026",
         "title": "Regarding need to promote employment-oriented skill development schemes in rural areas of the country",
@@ -411,17 +421,17 @@
       },
       {
         "date": "27.03.2026",
-        "title": "Demand for Comprehensive Regulations to Protect Children from Social Media and Online Gaming Addiction",
-        "type": "Special Mention"
-      },
-      {
-        "date": "27.03.2026",
         "title": "Regarding establishment of Skill Development Centres for Ex-servicemen and welfare schemes for Martyrs' families in Shekhawati region in Rajasthan",
         "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "27.03.2026",
         "title": "Issue Regarding Irregularities in MSP Procurement in Rajasthan",
+        "type": "Special Mention"
+      },
+      {
+        "date": "27.03.2026",
+        "title": "Demand for Comprehensive Regulations to Protect Children from Social Media and Online Gaming Addiction",
         "type": "Special Mention"
       },
       {
@@ -526,8 +536,8 @@
       },
       {
         "date": "11.02.2025",
-        "title": "Request to govt for the construction of the Railway Under Passes at Churu District",
-        "type": "Special Mention"
+        "title": "Discussion on The Union Budget � 2025-2026",
+        "type": "Budget (General)"
       },
       {
         "date": "11.02.2025",
@@ -536,8 +546,8 @@
       },
       {
         "date": "11.02.2025",
-        "title": "Discussion on The Union Budget � 2025-2026",
-        "type": "Budget (General)"
+        "title": "Request to govt for the construction of the Railway Under Passes at Churu District",
+        "type": "Special Mention"
       },
       {
         "date": "10.02.2025",
@@ -561,13 +571,13 @@
       },
       {
         "date": "16.12.2024",
-        "title": "Supplementary Demands for Grants - First Batch for 2024-25",
-        "type": "Budget (General)"
+        "title": "Demand to clear the Pending claims of Prime Minister Crop Insurance Scheme in Rajasthan",
+        "type": "Special Mention"
       },
       {
         "date": "16.12.2024",
-        "title": "Demand to clear the Pending claims of Prime Minister Crop Insurance Scheme in Rajasthan",
-        "type": "Special Mention"
+        "title": "Supplementary Demands for Grants - First Batch for 2024-25",
+        "type": "Budget (General)"
       },
       {
         "date": "12.12.2024",
@@ -626,12 +636,12 @@
       },
       {
         "date": "29.07.2024",
-        "title": "Request to minister to re-start the korba-gevra road passenger train and start pit line at korba",
+        "title": "Request to govt provide different budget for strengthen the panchayats",
         "type": "Special Mention"
       },
       {
         "date": "29.07.2024",
-        "title": "Request to govt provide different budget for strengthen the panchayats",
+        "title": "Request to minister to re-start the korba-gevra road passenger train and start pit line at korba",
         "type": "Special Mention"
       },
       {
@@ -656,19 +666,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 33.7,
-      "value": 54
+      "national_avg": 22.9,
+      "state_avg": 35.3,
+      "value": 56
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.8,
+      "national_avg": 0.7,
+      "state_avg": 1.6,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 161,
-      "value": 164
+      "national_avg": 126,
+      "state_avg": 170,
+      "value": 174
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/rahul-kaswan"
   },

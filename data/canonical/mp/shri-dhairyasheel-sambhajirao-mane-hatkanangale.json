@@ -327,12 +327,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
-      "value": 77
+      "state_avg": 85,
+      "value": 78
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Revive the Technology Upgradation Fund and clear subsidy problems; support powerlooms; solar cluster; include in PM MITRA; 100% subsidy for ZLD projects across the country; implement the approved rail line.",
+        "type": "Special Mention"
+      },
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "06.08.2026",
         "title": "Regarding need to safeguard the interests of Marathi-speaking people residing on MaharashtraKarnataka border",
@@ -340,8 +350,8 @@
       },
       {
         "date": "02.04.2026",
-        "title": "The Central Armed Police Forces (General Administration) Bill, 2026",
-        "type": "Government Bills"
+        "title": "Issue related to Growing Threats from Wild Animals in Chandoli and the Need for Effective Measures to Protect Citizens and Children",
+        "type": "Special Mention"
       },
       {
         "date": "02.04.2026",
@@ -350,8 +360,8 @@
       },
       {
         "date": "02.04.2026",
-        "title": "Issue related to Growing Threats from Wild Animals in Chandoli and the Need for Effective Measures to Protect Citizens and Children",
-        "type": "Special Mention"
+        "title": "The Central Armed Police Forces (General Administration) Bill, 2026",
+        "type": "Government Bills"
       },
       {
         "date": "01.04.2026",
@@ -450,19 +460,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 32,
-      "value": 23
+      "national_avg": 22.9,
+      "state_avg": 34.1,
+      "value": 25
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.9,
+      "national_avg": 0.7,
+      "state_avg": 1.6,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 181,
-      "value": 239
+      "national_avg": 126,
+      "state_avg": 190,
+      "value": 254
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/dhairyasheel-sambhajirao-mane"
   },

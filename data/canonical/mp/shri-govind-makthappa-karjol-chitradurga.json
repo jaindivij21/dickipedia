@@ -343,12 +343,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 80,
-      "value": 73
+      "state_avg": 81,
+      "value": 75
     },
     "debate_titles": [
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "19.03.2025",
         "title": "Discussion on the Demands for Grants Nos. 62 and 63 under the control of the Ministry of Jal Shakti",
@@ -361,19 +366,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 11.7,
-      "value": 2
+      "national_avg": 22.9,
+      "state_avg": 12.3,
+      "value": 3
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": 0.1,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 96,
-      "value": 87
+      "national_avg": 126,
+      "state_avg": 102,
+      "value": 93
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/govind-makthappa-karjol"
   },

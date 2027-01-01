@@ -443,12 +443,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
-      "value": 88
+      "state_avg": 85,
+      "value": 89
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "The National Anti-Doping (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
+      {
+        "date": "24.12.2026",
+        "title": "Regarding need to accord Scheduled Tribe status to the nomadic Waddera community in Telangana and extend them benefits under the Scheme for Economic Empowerment by DNTs (SEED)",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "28.07.2026",
         "title": "Regarding need to impress upon the Government of Andhra Pradesh to reimburse the expenditure incurred by Government of Telangana on services provided during the process of bifurcation",
@@ -466,13 +476,13 @@
       },
       {
         "date": "01.04.2026",
-        "title": "The Jan Vishwas (Amendment of Provisions) Bill, 2026",
-        "type": "Government Bills"
+        "title": "Concern over BCCI rule restricting OCI players from participating in Indian tournaments",
+        "type": "Special Mention"
       },
       {
         "date": "01.04.2026",
-        "title": "Concern over BCCI rule restricting OCI players from participating in Indian tournaments",
-        "type": "Special Mention"
+        "title": "The Jan Vishwas (Amendment of Provisions) Bill, 2026",
+        "type": "Government Bills"
       },
       {
         "date": "25.03.2026",
@@ -556,23 +566,23 @@
       },
       {
         "date": "12.03.2025",
-        "title": "Regarding need to provide stoppage to various trains at Ramannapet Railway Station in Telangana",
-        "type": "LS - Matters under (Rule-377)"
-      },
-      {
-        "date": "12.03.2025",
         "title": "Request for Establishing Atal Tinkering Labs in Telangana�s Integrated Schools",
         "type": "Special Mention"
       },
       {
-        "date": "11.02.2025",
-        "title": "Request for Reconsideration of Funding and Support for NIRDPR",
-        "type": "Special Mention"
+        "date": "12.03.2025",
+        "title": "Regarding need to provide stoppage to various trains at Ramannapet Railway Station in Telangana",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "11.02.2025",
         "title": "Discussion on The Union Budget � 2025-2026",
         "type": "Budget (General)"
+      },
+      {
+        "date": "11.02.2025",
+        "title": "Request for Reconsideration of Funding and Support for NIRDPR",
+        "type": "Special Mention"
       },
       {
         "date": "04.02.2025",
@@ -611,19 +621,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 16.2,
-      "value": 32
+      "national_avg": 22.9,
+      "state_avg": 18.1,
+      "value": 34
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.1,
+      "national_avg": 0.7,
+      "state_avg": 0.3,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 123,
-      "value": 161
+      "national_avg": 126,
+      "state_avg": 129,
+      "value": 168
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/chamala-kiran-kumar-reddy"
   },

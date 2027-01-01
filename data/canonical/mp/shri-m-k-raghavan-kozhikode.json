@@ -515,12 +515,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 81,
-      "value": 73
+      "value": 74
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "Exempt Kerala from highway-side restrictions",
+        "type": "Special Mention"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "Supply disruption in Lakshadweep",
+        "type": "Special Mention"
+      },
+      {
+        "date": "22.12.2026",
+        "title": "Regarding need to expedite the redevelopment work of Kozhikode Railway station in Kerala.",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "27.07.2026",
         "title": "Regarding need to ensure impartial judicial inquiry into alleged police high-handedness on protesters in Delhi and need to address their grievances with dialogues",
@@ -588,13 +603,13 @@
       },
       {
         "date": "10.03.2025",
-        "title": "need to address the grievances of ASHA workers of Kerala",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Request for Uniform Remuneration, Retirement Benefits, and Resolution of ASHA Workers' Agitation",
+        "type": "Special Mention"
       },
       {
         "date": "10.03.2025",
-        "title": "Request for Uniform Remuneration, Retirement Benefits, and Resolution of ASHA Workers' Agitation",
-        "type": "Special Mention"
+        "title": "need to address the grievances of ASHA workers of Kerala",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "11.02.2025",
@@ -653,19 +668,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 34.5,
-      "value": 26
+      "national_avg": 22.9,
+      "state_avg": 37.7,
+      "value": 29
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 1.4,
+      "national_avg": 0.7,
+      "state_avg": 2.2,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 141,
-      "value": 155
+      "national_avg": 126,
+      "state_avg": 148,
+      "value": 162
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan"
   },

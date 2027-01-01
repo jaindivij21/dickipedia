@@ -606,12 +606,32 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 92,
       "value": 94
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Said the Election Commission is responsible for a clean voter list and fair elections; criticised its lack of concrete action.",
+        "type": "Special Mention"
+      },
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "PM Relief Fund medical assistance",
+        "type": "Special Mention"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "Regarding need to ensure transparent implementation of reservation rules in UPPSC and other Government recruitments",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "05.08.2026",
         "title": "Regarding alleged financial irregularities in donations to Shri Ram Temple, Ayodhya",
@@ -794,19 +814,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.8,
-      "value": 36
+      "national_avg": 22.9,
+      "state_avg": 24.1,
+      "value": 40
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
+      "national_avg": 0.7,
+      "state_avg": 0.5,
       "value": 2
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 90,
-      "value": 134
+      "national_avg": 126,
+      "state_avg": 95,
+      "value": 141
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/dharmendra-yadav"
   },

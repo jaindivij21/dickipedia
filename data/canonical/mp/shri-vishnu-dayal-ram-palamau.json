@@ -118,12 +118,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 87,
+      "state_avg": 88,
       "value": 99
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Send a high-level central inspection team; fix accountability; appoint doctors; provide equipment and facilities; complete the building.",
+        "type": "Special Mention"
+      },
+      {
+        "date": "21.12.2026",
+        "title": "Regarding need to operationalize MeralBhawnathpur rail line and expedite construction of the remaining Bhawnathpur - Chopan railway Section in Jharkhand",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "11.08.2026",
         "title": "Regarding commencement of regular commercial flight services from Chiyanki Airport, Palamu in Jharkhand under the UDAN Scheme",
@@ -171,13 +181,13 @@
       },
       {
         "date": "18.03.2026",
-        "title": "Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers Welfare",
-        "type": "Demands for Grants"
+        "title": "Regarding need to reopen the SBI branch, Redma in Medininagar and also open new branches of SBI in Bishnupur and Bargarh in Palamu Parliamentary Constituency",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "18.03.2026",
-        "title": "Regarding need to reopen the SBI branch, Redma in Medininagar and also open new branches of SBI in Bishnupur and Bargarh in Palamu Parliamentary Constituency",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers Welfare",
+        "type": "Demands for Grants"
       },
       {
         "date": "16.03.2026",
@@ -346,19 +356,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 25.5,
-      "value": 44
+      "national_avg": 22.9,
+      "state_avg": 27,
+      "value": 46
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 1,
-      "value": 3
+      "national_avg": 0.7,
+      "state_avg": 1.3,
+      "value": 6
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 145,
-      "value": 224
+      "national_avg": 126,
+      "state_avg": 153,
+      "value": 240
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/vishnu-dayal-ram"
   },

@@ -446,10 +446,10 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 85,
-      "value": 85
+      "state_avg": 86,
+      "value": 86
     },
     "debate_titles": [
       {
@@ -464,19 +464,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 15.2,
+      "national_avg": 22.9,
+      "state_avg": 16.3,
       "value": 2
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.1,
+      "national_avg": 0.7,
+      "state_avg": 0.3,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 92,
-      "value": 29
+      "national_avg": 126,
+      "state_avg": 97,
+      "value": 32
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/ranjit-dutta"
   },

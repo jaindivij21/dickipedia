@@ -349,12 +349,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 93,
+      "state_avg": 92,
       "value": 100
     },
     "debate_titles": [
+      {
+        "date": "24.12.2026",
+        "title": "Regarding need to set up PGIMER Satellite Center in Ambala and Yamunanagar in Haryana",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "02.04.2026",
         "title": "The Central Armed Police Forces (General Administration) Bill, 2026",
@@ -382,13 +387,13 @@
       },
       {
         "date": "04.12.2025",
-        "title": "Regarding need to increase the amount of funds allocated under MPLADS and also to waive GST imposed on MPLADS",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "The Health Security Se National Security Cess Bill, 2025",
+        "type": "Government Bills"
       },
       {
         "date": "04.12.2025",
-        "title": "The Health Security Se National Security Cess Bill, 2025",
-        "type": "Government Bills"
+        "title": "Regarding need to increase the amount of funds allocated under MPLADS and also to waive GST imposed on MPLADS",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "18.08.2025",
@@ -432,19 +437,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 15.7,
-      "value": 15
+      "national_avg": 22.9,
+      "state_avg": 16.6,
+      "value": 16
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": null,
-      "value": 0
+      "national_avg": 0.7,
+      "state_avg": 0.6,
+      "value": 1
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 104,
-      "value": 67
+      "national_avg": 126,
+      "state_avg": 111,
+      "value": 72
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/varun-chaudhury"
   },

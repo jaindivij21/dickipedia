@@ -348,12 +348,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 68,
-      "value": 45
+      "value": 47
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "The National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "29.07.2026",
         "title": "Regarding need to exempt the school teachers from mandatory criteria of Teacher Eligibility Test (TET) qualification in West Bengal and other parts of country",
@@ -381,19 +386,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 12.6,
-      "value": 5
+      "national_avg": 22.9,
+      "state_avg": 13.5,
+      "value": 6
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": 0.1,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 66,
-      "value": 117
+      "national_avg": 126,
+      "state_avg": 69,
+      "value": 120
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/rachna-banerjee"
   },

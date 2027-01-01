@@ -442,12 +442,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 80,
       "value": 80
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "LPG connections and refills",
+        "type": "Special Mention"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "The National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
+      {
+        "date": "22.12.2026",
+        "title": "Supplementary Demands for Grants � First Batch for 2026-27",
+        "type": "Demands for Grants"
+      },
       {
         "date": "29.07.2026",
         "title": "Regarding need to operationalize the Vellore Airport in Tamil Nadu under UDAN Scheme",
@@ -505,18 +520,13 @@
       },
       {
         "date": "30.07.2025",
-        "title": "Regarding need to declare �Thirukkural� the book authored by Tamil poet Thiruvalluvar as National Treasure Book of the country",
-        "type": "LS - Matters under (Rule-377)"
-      },
-      {
-        "date": "30.07.2025",
         "title": "Demand to declare Thirukkural as a national treasure book",
         "type": "Special Mention"
       },
       {
-        "date": "03.04.2025",
-        "title": "The Protection of Interests in Aircraft Objects Bill, 2025",
-        "type": "Government Bills"
+        "date": "30.07.2025",
+        "title": "Regarding need to declare �Thirukkural� the book authored by Tamil poet Thiruvalluvar as National Treasure Book of the country",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "03.04.2025",
@@ -527,6 +537,11 @@
         "date": "03.04.2025",
         "title": "Request for Construction and Completion of Railway Over-bridges and Underpasses in K. V. Kuppam Area to Improve Connectivity and Ease Traffic Congestion",
         "type": "Special Mention"
+      },
+      {
+        "date": "03.04.2025",
+        "title": "The Protection of Interests in Aircraft Objects Bill, 2025",
+        "type": "Government Bills"
       },
       {
         "date": "01.04.2025",
@@ -565,13 +580,13 @@
       },
       {
         "date": "12.03.2025",
-        "title": "The Oilfields (Regulation and Development) Amendment Bill, 2024",
-        "type": "Government Bills"
+        "title": "Request to Ensure Fair and Equitable Delimitation Process Respecting Federal Spirit and Recognizing Progressive States� Contributions",
+        "type": "Special Mention"
       },
       {
         "date": "12.03.2025",
-        "title": "Request to Ensure Fair and Equitable Delimitation Process Respecting Federal Spirit and Recognizing Progressive States� Contributions",
-        "type": "Special Mention"
+        "title": "The Oilfields (Regulation and Development) Amendment Bill, 2024",
+        "type": "Government Bills"
       },
       {
         "date": "11.03.2025",
@@ -675,19 +690,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 25.6,
-      "value": 45
+      "national_avg": 22.9,
+      "state_avg": 26.9,
+      "value": 48
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.6,
+      "national_avg": 0.7,
+      "state_avg": 1.1,
       "value": 3
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 132,
-      "value": 163
+      "national_avg": 126,
+      "state_avg": 139,
+      "value": 170
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/d-m-kathir-anand"
   },

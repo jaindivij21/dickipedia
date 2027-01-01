@@ -391,12 +391,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
+      "state_avg": 85,
       "value": 86
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Permit sports sites only after all rules, medical facilities and trained staff are in place; strict government action.",
+        "type": "Special Mention"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "i) The Central Goods and Services Tax (Amendment) Bill, 2026; ii) The Integrated Goods and Services Tax (Amendment) Bill, 2026; and iii) The Union Territory Goods and Services Tax (Amendment) Bill, 2026.",
+        "type": "Government Bills"
+      },
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "02.04.2026",
         "title": "The Central Armed Police Forces (General Administration) Bill, 2026",
@@ -454,13 +469,13 @@
       },
       {
         "date": "17.03.2025",
-        "title": "Regarding wild animal menace in Yavatmal and Washim districts in Maharashtra",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways",
+        "type": "Budget (General)"
       },
       {
         "date": "17.03.2025",
-        "title": "Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways",
-        "type": "Budget (General)"
+        "title": "Regarding wild animal menace in Yavatmal and Washim districts in Maharashtra",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "12.03.2025",
@@ -524,19 +539,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 32,
-      "value": 25
+      "national_avg": 22.9,
+      "state_avg": 34.1,
+      "value": 28
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.9,
+      "national_avg": 0.7,
+      "state_avg": 1.6,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 181,
-      "value": 170
+      "national_avg": 126,
+      "state_avg": 190,
+      "value": 174
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/sanjay-uttamrao-deshmukh"
   },

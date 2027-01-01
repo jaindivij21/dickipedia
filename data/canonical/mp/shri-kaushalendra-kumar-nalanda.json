@@ -375,12 +375,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 89,
       "value": 99
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "The Railways (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "i) The Central Goods and Services Tax (Amendment) Bill, 2026; ii) The Integrated Goods and Services Tax (Amendment) Bill, 2026; and iii) The Union Territory Goods and Services Tax (Amendment) Bill, 2026.",
+        "type": "Government Bills"
+      },
       {
         "date": "12.08.2026",
         "title": "Regarding need to establish a Naturopathy Treatment Centre and Ayurvedic College in Rajgir, Bihar",
@@ -443,13 +453,13 @@
       },
       {
         "date": "03.12.2025",
-        "title": "The Central Excise (Amendment) Bill, 2025",
-        "type": "Government Bills"
+        "title": "Regarding the problems of paddy farmers of Bihar",
+        "type": "Special Mention"
       },
       {
         "date": "03.12.2025",
-        "title": "Regarding the problems of paddy farmers of Bihar",
-        "type": "Special Mention"
+        "title": "The Central Excise (Amendment) Bill, 2025",
+        "type": "Government Bills"
       },
       {
         "date": "01.12.2025",
@@ -458,13 +468,13 @@
       },
       {
         "date": "27.03.2025",
-        "title": "Request for Construction of Underpass or Overbridge at Kukriya Village on Daniawan-Bihar Sharif Rail Section",
-        "type": "Special Mention"
+        "title": "Regarding progress of Smart City projects in Bihar",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "27.03.2025",
-        "title": "Regarding progress of Smart City projects in Bihar",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Request for Construction of Underpass or Overbridge at Kukriya Village on Daniawan-Bihar Sharif Rail Section",
+        "type": "Special Mention"
       },
       {
         "date": "25.03.2025",
@@ -538,13 +548,13 @@
       },
       {
         "date": "22.07.2024",
-        "title": "Discussion on India's preparedness for upcoming Olympic Games",
-        "type": "LS - Short Duration Discussions (Rule-193)"
+        "title": "Demand for rail connectivity to Nalanda",
+        "type": "Special Mention"
       },
       {
         "date": "22.07.2024",
-        "title": "Demand for rail connectivity to Nalanda",
-        "type": "Special Mention"
+        "title": "Discussion on India's preparedness for upcoming Olympic Games",
+        "type": "LS - Short Duration Discussions (Rule-193)"
       },
       {
         "date": "02.07.2024",
@@ -553,19 +563,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.9,
-      "value": 34
+      "national_avg": 22.9,
+      "state_avg": 24.3,
+      "value": 36
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.6,
+      "national_avg": 0.7,
+      "state_avg": 0.8,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 104,
-      "value": 159
+      "national_avg": 126,
+      "state_avg": 110,
+      "value": 166
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/kaushalendra-kumar"
   },

@@ -423,12 +423,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 96,
       "value": 100
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Regarding need to expedite the opening of the Delhi University Girls' college at Fatehpur Beri (Bhati village) in South Delhi Parliamentary Constituency",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "24.12.2026",
+        "title": "Regarding need to regularise 69 affluent colonies and 92 O-Zone colonies in Delhi.",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "The National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "11.08.2026",
         "title": "Regarding need for retention of the Kendriya Vidyalaya at Badarpur, Delhi and expeditious opening of the proposed Delhi University college at Fatehpur Beri",
@@ -581,19 +596,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 20.2,
-      "value": 30
+      "national_avg": 22.9,
+      "state_avg": 21,
+      "value": 33
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": 0.5,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 172,
-      "value": 169
+      "national_avg": 126,
+      "state_avg": 181,
+      "value": 176
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/ramvir-singh-bidhuri"
   },

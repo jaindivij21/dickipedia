@@ -368,12 +368,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 92,
       "value": 94
     },
     "debate_titles": [
+      {
+        "date": "22.12.2026",
+        "title": "Regarding development of religious and historical sites in Rajgarh Parliamentary Constituency under the PRASHAD Scheme to promote religious tourism",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "03.08.2026",
         "title": "Regarding need to develop Narsinghharh in Rajgarh Parliamentary Constituency, Madhya Pradesh as a tourist Circuit",
@@ -511,19 +516,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 18.4,
-      "value": 27
+      "national_avg": 22.9,
+      "state_avg": 19.3,
+      "value": 28
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
+      "national_avg": 0.7,
+      "state_avg": 0.8,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 136,
-      "value": 51
+      "national_avg": 126,
+      "state_avg": 143,
+      "value": 59
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/rodmal-nagar"
   },

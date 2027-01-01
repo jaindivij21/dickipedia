@@ -456,12 +456,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
-      "value": 90
+      "state_avg": 85,
+      "value": 88
     },
     "debate_titles": [
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "12.08.2026",
         "title": "Regarding need to provide direct railway connectivity between Karad and Pandharpur via Vita and Atpadi in Sangli distirct, Maharashtra",
@@ -484,7 +489,7 @@
       },
       {
         "date": "27.03.2026",
-        "title": "Request for Establishment of Addiction Treatment Centers in Sangli District",
+        "title": "Text not available 65",
         "type": "Special Mention"
       },
       {
@@ -494,7 +499,7 @@
       },
       {
         "date": "27.03.2026",
-        "title": "Text not available 65",
+        "title": "Request for Establishment of Addiction Treatment Centers in Sangli District",
         "type": "Special Mention"
       },
       {
@@ -514,13 +519,13 @@
       },
       {
         "date": "18.03.2026",
-        "title": "Regarding need to strengthen and stabilise the SNA-SPARSH, the Centralised Payment System to ensure timely payment of salary and grant of funds involved with Centrally Sponsored Schemes",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers Welfare",
+        "type": "Demands for Grants"
       },
       {
         "date": "18.03.2026",
-        "title": "Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers Welfare",
-        "type": "Demands for Grants"
+        "title": "Regarding need to strengthen and stabilise the SNA-SPARSH, the Centralised Payment System to ensure timely payment of salary and grant of funds involved with Centrally Sponsored Schemes",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "16.03.2026",
@@ -534,12 +539,12 @@
       },
       {
         "date": "12.02.2026",
-        "title": "Request for Protection of Children and Villagers from Increasing Leopard Attacks in Maharashtra",
+        "title": "Issues Relating to Social Security Pension in Chandigarh and Income Tax Exemption for Armed Forces Personnel",
         "type": "Special Mention"
       },
       {
         "date": "12.02.2026",
-        "title": "Issues Relating to Social Security Pension in Chandigarh and Income Tax Exemption for Armed Forces Personnel",
+        "title": "Request for Protection of Children and Villagers from Increasing Leopard Attacks in Maharashtra",
         "type": "Special Mention"
       },
       {
@@ -554,13 +559,13 @@
       },
       {
         "date": "17.12.2025",
-        "title": "The Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin): VB - G RAM G Bill, 2025",
-        "type": "Government Bills"
+        "title": "Regarding need to release the pending central funds under Jal Jeevan Mission to expedite completion of drinking water projects in Sangli district, Maharashtra",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "17.12.2025",
-        "title": "Regarding need to release the pending central funds under Jal Jeevan Mission to expedite completion of drinking water projects in Sangli district, Maharashtra",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "The Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin): VB - G RAM G Bill, 2025",
+        "type": "Government Bills"
       },
       {
         "date": "16.12.2025",
@@ -574,23 +579,18 @@
       },
       {
         "date": "10.12.2025",
-        "title": "Discussion on Election Reforms",
-        "type": "LS - Short Duration Discussions (Rule-193)"
+        "title": "Regarding need for a statutory urban employment guarantee policy on the lines of the MGNREGA to address unemployment in urban areas",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "10.12.2025",
-        "title": "Regarding need for a statutory urban employment guarantee policy on the lines of the MGNREGA to address unemployment in urban areas",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Discussion on Election Reforms",
+        "type": "LS - Short Duration Discussions (Rule-193)"
       },
       {
         "date": "08.12.2025",
         "title": "Discussion on the 150th Anniversary of the National Song �Vande Mataram�",
         "type": "LS - Short Duration Discussions (Rule-193)"
-      },
-      {
-        "date": "04.12.2025",
-        "title": "Request for Action Against Student Harassment and Violations of the RTE Act Leading to Rising Student Suicides",
-        "type": "Special Mention"
       },
       {
         "date": "04.12.2025",
@@ -603,13 +603,13 @@
         "type": "Special Mention"
       },
       {
-        "date": "03.12.2025",
-        "title": "The Central Excise (Amendment) Bill, 2025",
-        "type": "Government Bills"
+        "date": "04.12.2025",
+        "title": "Request for Action Against Student Harassment and Violations of the RTE Act Leading to Rising Student Suicides",
+        "type": "Special Mention"
       },
       {
         "date": "03.12.2025",
-        "title": "Demand for relief to farmers affected by heavy rains in Marathwada",
+        "title": "Demand to provide help to rainfall affected farmers of Maharashtra",
         "type": "Special Mention"
       },
       {
@@ -619,8 +619,13 @@
       },
       {
         "date": "03.12.2025",
-        "title": "Demand to provide help to rainfall affected farmers of Maharashtra",
+        "title": "Demand for relief to farmers affected by heavy rains in Marathwada",
         "type": "Special Mention"
+      },
+      {
+        "date": "03.12.2025",
+        "title": "The Central Excise (Amendment) Bill, 2025",
+        "type": "Government Bills"
       },
       {
         "date": "20.08.2025",
@@ -654,11 +659,6 @@
       },
       {
         "date": "03.04.2025",
-        "title": "The Protection of Interests in Aircraft Objects Bill, 2025",
-        "type": "Government Bills"
-      },
-      {
-        "date": "03.04.2025",
         "title": "Demand for Granting Shaheed Status and Bharat Ratna to Bhagat Singh",
         "type": "Special Mention"
       },
@@ -668,14 +668,19 @@
         "type": "Special Mention"
       },
       {
-        "date": "28.03.2025",
-        "title": "The Carriage of Goods by Sea Bill, 2024",
+        "date": "03.04.2025",
+        "title": "The Protection of Interests in Aircraft Objects Bill, 2025",
         "type": "Government Bills"
       },
       {
         "date": "28.03.2025",
         "title": "Request for Implementation of Koshyari Committee Report and Increase in Minimum Pension under EPS-95 Scheme",
         "type": "Special Mention"
+      },
+      {
+        "date": "28.03.2025",
+        "title": "The Carriage of Goods by Sea Bill, 2024",
+        "type": "Government Bills"
       },
       {
         "date": "27.03.2025",
@@ -719,13 +724,13 @@
       },
       {
         "date": "17.03.2025",
-        "title": "Request to the Government to Prevent Privatization of IDBI Bank and Maintain Its Current Status",
-        "type": "Special Mention"
+        "title": "Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways",
+        "type": "Budget (General)"
       },
       {
         "date": "17.03.2025",
-        "title": "Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways",
-        "type": "Budget (General)"
+        "title": "Request to the Government to Prevent Privatization of IDBI Bank and Maintain Its Current Status",
+        "type": "Special Mention"
       },
       {
         "date": "12.03.2025",
@@ -774,13 +779,13 @@
       },
       {
         "date": "16.12.2024",
-        "title": "Regarding Vijay Diwas",
-        "type": "Submissions by Members"
+        "title": "Supplementary Demands for Grants - First Batch for 2024-25",
+        "type": "Budget (General)"
       },
       {
         "date": "16.12.2024",
-        "title": "Supplementary Demands for Grants - First Batch for 2024-25",
-        "type": "Budget (General)"
+        "title": "Regarding Vijay Diwas",
+        "type": "Submissions by Members"
       },
       {
         "date": "16.12.2024",
@@ -899,19 +904,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 32,
-      "value": 87
+      "national_avg": 22.9,
+      "state_avg": 34.1,
+      "value": 88
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.9,
+      "national_avg": 0.7,
+      "state_avg": 1.6,
       "value": 3
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 181,
-      "value": 208
+      "national_avg": 126,
+      "state_avg": 190,
+      "value": 223
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/vishal-dada-prakashbapu-patil"
   },

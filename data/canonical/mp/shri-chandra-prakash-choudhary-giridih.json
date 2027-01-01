@@ -509,12 +509,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 87,
-      "value": 89
+      "state_avg": 88,
+      "value": 90
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
+      {
+        "date": "28.12.2026",
+        "title": "Regarding need to provide separate Census Codes for the Sarna religion of the Kudmi Community and the Kudmali language",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "06.08.2026",
         "title": "Regarding construction of RoBs/RuBs at level crossings on railway lines under Dhanbad Division of East Central Railway",
@@ -632,19 +642,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 25.5,
-      "value": 23
+      "national_avg": 22.9,
+      "state_avg": 27,
+      "value": 25
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 1,
+      "national_avg": 0.7,
+      "state_avg": 1.3,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 145,
-      "value": 125
+      "national_avg": 126,
+      "state_avg": 153,
+      "value": 131
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/chandra-prakash-choudhary"
   },

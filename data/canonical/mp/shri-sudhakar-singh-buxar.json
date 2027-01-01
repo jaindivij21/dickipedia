@@ -527,12 +527,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 89,
-      "value": 95
+      "value": 96
     },
     "debate_titles": [
+      {
+        "date": "22.12.2026",
+        "title": "Supplementary Demands for Grants � First Batch for 2026-27",
+        "type": "Demands for Grants"
+      },
       {
         "date": "12.08.2026",
         "title": "Regarding need to ensure transparency and consent of farmers before land acquisition for the proposed Satellite Township scheme in Bihar",
@@ -655,13 +660,13 @@
       },
       {
         "date": "17.12.2024",
-        "title": "The Readjustment of Representation of Scheduled Tribes in Assembly Constituencies of the State of Goa Bill, 2024",
-        "type": "Government Bills"
+        "title": "Regarding review and modification of compensation policy under the Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "17.12.2024",
-        "title": "Regarding review and modification of compensation policy under the Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "The Readjustment of Representation of Scheduled Tribes in Assembly Constituencies of the State of Goa Bill, 2024",
+        "type": "Government Bills"
       },
       {
         "date": "16.12.2024",
@@ -710,19 +715,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.9,
-      "value": 35
+      "national_avg": 22.9,
+      "state_avg": 24.3,
+      "value": 36
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.6,
+      "national_avg": 0.7,
+      "state_avg": 0.8,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 104,
-      "value": 110
+      "national_avg": 126,
+      "state_avg": 110,
+      "value": 117
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/sudhakar-singh"
   },

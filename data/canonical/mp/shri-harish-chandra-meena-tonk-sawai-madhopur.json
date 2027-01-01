@@ -419,12 +419,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 96,
       "value": 98
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Regarding need to convert the TonkSawai Madhopur section of National Highway in Rajasthan to a four lane road",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "02.04.2026",
         "title": "Demand for Railway Line Connecting Tonk with Ajmer and Nasirabad",
@@ -522,19 +527,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 33.7,
-      "value": 19
+      "national_avg": 22.9,
+      "state_avg": 35.3,
+      "value": 20
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.8,
+      "national_avg": 0.7,
+      "state_avg": 1.6,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 161,
-      "value": 121
+      "national_avg": 126,
+      "state_avg": 170,
+      "value": 127
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/harish-chandra-meena"
   },

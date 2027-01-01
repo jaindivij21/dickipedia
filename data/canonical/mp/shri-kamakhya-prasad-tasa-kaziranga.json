@@ -372,12 +372,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 85,
-      "value": 81
+      "state_avg": 86,
+      "value": 82
     },
     "debate_titles": [
+      {
+        "date": "30.12.2026",
+        "title": "Regarding need to enforce Motor Vehicles Act in letter and spirit to control the increasing road accidents in the Country",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "Rising cancer, liver and kidney disease in Assam",
+        "type": "Special Mention"
+      },
       {
         "date": "03.08.2026",
         "title": "Regarding need to address the problems in flood-affected districts in Assam",
@@ -475,19 +485,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 15.2,
-      "value": 19
+      "national_avg": 22.9,
+      "state_avg": 16.3,
+      "value": 21
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.1,
+      "national_avg": 0.7,
+      "state_avg": 0.3,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 92,
-      "value": 72
+      "national_avg": 126,
+      "state_avg": 97,
+      "value": 77
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/kamakhya-prasad-tasa"
   },

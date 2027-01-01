@@ -976,12 +976,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 87,
-      "value": 85
+      "state_avg": 88,
+      "value": 86
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Regarding need to include Ghatwar/Ghatwal Community of Jharkhand in the list of Scheduled Tribes.",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "Road access and railway crossings in Dhanbad",
+        "type": "Special Mention"
+      },
       {
         "date": "27.07.2026",
         "title": "Regarding extension of Dhanbad-Delhi train upto Katra",
@@ -1134,19 +1144,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 25.5,
-      "value": 30
+      "national_avg": 22.9,
+      "state_avg": 27,
+      "value": 32
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 1,
+      "national_avg": 0.7,
+      "state_avg": 1.3,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 145,
-      "value": 214
+      "national_avg": 126,
+      "state_avg": 153,
+      "value": 229
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/dulu-mahato"
   },

@@ -488,12 +488,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 80,
       "value": 92
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Regarding need to allocate funds for completion of doubling of Parassala-Kanniyakumari railway section and other pending railway projects in Kanniyakumari district, Tamil Nadu",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "10.08.2026",
         "title": "Regarding need to establish an Indian Coast Guard station in Kanniyakumari with advanced search and rescue infrastructure",
@@ -626,13 +631,13 @@
       },
       {
         "date": "31.07.2024",
-        "title": "Regarding investment in Rubber Research Station at Kanniyakumari",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Discussion on the Demand for Grant No. 85 under the control of the Ministry of Railways",
+        "type": "Budget (General)"
       },
       {
         "date": "31.07.2024",
-        "title": "Discussion on the Demand for Grant No. 85 under the control of the Ministry of Railways",
-        "type": "Budget (General)"
+        "title": "Regarding investment in Rubber Research Station at Kanniyakumari",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "29.07.2024",
@@ -656,19 +661,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 25.6,
-      "value": 32
+      "national_avg": 22.9,
+      "state_avg": 26.9,
+      "value": 33
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.6,
-      "value": 0
+      "national_avg": 0.7,
+      "state_avg": 1.1,
+      "value": 3
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 132,
-      "value": 194
+      "national_avg": 126,
+      "state_avg": 139,
+      "value": 201
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/vijayakumar-alias-vijay-vasanth"
   },

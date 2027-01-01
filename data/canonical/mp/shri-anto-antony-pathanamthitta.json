@@ -500,12 +500,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 81,
-      "value": 78
+      "value": 77
     },
     "debate_titles": [
+      {
+        "date": "22.12.2026",
+        "title": "Regarding need to take comprehensive measures to control reported exorbitant rise in domestic and international airfares.",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "06.08.2026",
         "title": "Regarding need for registration of Nurses under National Nurses Registration and Tracking System along with issuance of Nurse Unique Identification Number Cards to them",
@@ -653,19 +658,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 34.5,
-      "value": 29
+      "national_avg": 22.9,
+      "state_avg": 37.7,
+      "value": 30
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 1.4,
+      "national_avg": 0.7,
+      "state_avg": 2.2,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 141,
-      "value": 194
+      "national_avg": 126,
+      "state_avg": 148,
+      "value": 202
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/anto-antony"
   },

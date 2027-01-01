@@ -426,12 +426,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 68,
-      "value": 90
+      "value": 91
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Regarding need to grant permanent land ownership to residents of tea gardens, cinchona plantations, forest villages and DI Fund areas in Northern districts of West Bengal",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "23.03.2026",
         "title": "Regarding need to provide Parja Patta Land Rights to residents of Tea Gardens alongwith implementation of New Labour Codes for revival of Tea Industry in West Bengal",
@@ -489,13 +494,13 @@
       },
       {
         "date": "30.07.2025",
-        "title": "Demand for alternative highway from siliguri to darjeeling",
-        "type": "Special Mention"
+        "title": "Regarding need to develop Metro Rail connectivity in Siliguri and adjoining areas in West Bengal",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "30.07.2025",
-        "title": "Regarding need to develop Metro Rail connectivity in Siliguri and adjoining areas in West Bengal",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Demand for alternative highway from siliguri to darjeeling",
+        "type": "Special Mention"
       },
       {
         "date": "21.07.2025",
@@ -619,19 +624,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 12.6,
-      "value": 37
+      "national_avg": 22.9,
+      "state_avg": 13.5,
+      "value": 38
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": 0.1,
-      "value": 2
+      "value": 4
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 66,
-      "value": 151
+      "national_avg": 126,
+      "state_avg": 69,
+      "value": 155
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/raju-bista"
   },

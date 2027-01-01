@@ -393,12 +393,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 84,
-      "value": 90
+      "value": 91
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
+      {
+        "date": "21.12.2026",
+        "title": "Regarding need to include Keonjhar district in Odisha under Pradhan Mantri Dhan - Dhaanya Krishi Yojana",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "10.08.2026",
         "title": "Regarding need to ensure early approval and implementation of the proposed Dangadhar and Jhalakani minor irrigation projects in Kendujhar district of Odisha",
@@ -501,19 +511,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 25.5,
-      "value": 20
+      "national_avg": 22.9,
+      "state_avg": 26.4,
+      "value": 22
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
+      "national_avg": 0.7,
+      "state_avg": 0.6,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 139,
-      "value": 123
+      "national_avg": 126,
+      "state_avg": 145,
+      "value": 126
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/ananta-nayak"
   },

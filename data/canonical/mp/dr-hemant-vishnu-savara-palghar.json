@@ -391,12 +391,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
+      "state_avg": 85,
       "value": 98
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Permit sports sites only after all rules, medical facilities and trained staff are in place; strict government action.",
+        "type": "Special Mention"
+      },
       {
         "date": "11.08.2026",
         "title": "Regarding need to take necessary steps to release Indian citizens who inadvertently crossed international border and got imprisoned in Pakistani jails",
@@ -479,13 +484,13 @@
       },
       {
         "date": "30.07.2025",
-        "title": "Regarding need to give recognition to sports certificates given to students by Navodaya Vidyalaya Samiti at par with those of State/National level",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Request to Enhance Frequency, Capacity, and Facilities of Virar�Churchgate�Dahanu Local Train Services",
+        "type": "Special Mention"
       },
       {
         "date": "30.07.2025",
-        "title": "Request to Enhance Frequency, Capacity, and Facilities of Virar�Churchgate�Dahanu Local Train Services",
-        "type": "Special Mention"
+        "title": "Regarding need to give recognition to sports certificates given to students by Navodaya Vidyalaya Samiti at par with those of State/National level",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "22.07.2025",
@@ -524,23 +529,13 @@
       },
       {
         "date": "10.03.2025",
-        "title": "The Bills of Lading Bill, 2024",
-        "type": "Government Bills"
-      },
-      {
-        "date": "10.03.2025",
         "title": "Regarding need to set up coaching centres for NEET and JEE in Eklavya Model Residential Schools and Tribal Schools in the country",
         "type": "LS - Matters under (Rule-377)"
       },
       {
-        "date": "11.02.2025",
-        "title": "Regarding need to establish an AYUSH Centre in Palghar district, Maharashtra",
-        "type": "LS - Matters under (Rule-377)"
-      },
-      {
-        "date": "11.02.2025",
-        "title": "Urgent Need for Strict Regulation and Censorship on Social Media, Broadcast, and OTT Platforms",
-        "type": "Special Mention"
+        "date": "10.03.2025",
+        "title": "The Bills of Lading Bill, 2024",
+        "type": "Government Bills"
       },
       {
         "date": "11.02.2025",
@@ -549,7 +544,17 @@
       },
       {
         "date": "11.02.2025",
+        "title": "Regarding need to establish an AYUSH Centre in Palghar district, Maharashtra",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "11.02.2025",
         "title": "Request for Development of Basic Infrastructure and Facilities in Pilgrimage Sites of Palghar, Maharashtra",
+        "type": "Special Mention"
+      },
+      {
+        "date": "11.02.2025",
+        "title": "Urgent Need for Strict Regulation and Censorship on Social Media, Broadcast, and OTT Platforms",
         "type": "Special Mention"
       },
       {
@@ -614,19 +619,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 32,
-      "value": 43
+      "national_avg": 22.9,
+      "state_avg": 34.1,
+      "value": 44
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.9,
-      "value": 3
+      "national_avg": 0.7,
+      "state_avg": 1.6,
+      "value": 6
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 181,
-      "value": 283
+      "national_avg": 126,
+      "state_avg": 190,
+      "value": 296
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/hemant-vishnu-savara"
   },

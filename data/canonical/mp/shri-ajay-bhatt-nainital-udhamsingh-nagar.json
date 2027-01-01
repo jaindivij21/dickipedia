@@ -128,12 +128,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 94,
-      "value": 95
+      "value": 96
     },
     "debate_titles": [
+      {
+        "date": "22.12.2026",
+        "title": "Regarding central assistance for agriculture and horticulture including establishment of cold chains and food processing centres in Uttarakhand",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "28.07.2026",
         "title": "Regarding need to provide a special package to compensate loss of life and property due to heavy rains and cloud bursts in Uttarakhand",
@@ -241,19 +246,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 9.3,
-      "value": 21
+      "national_avg": 22.9,
+      "state_avg": 9.8,
+      "value": 22
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": null,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 94,
-      "value": 67
+      "national_avg": 126,
+      "state_avg": 99,
+      "value": 70
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/ajay-bhatt"
   },

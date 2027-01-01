@@ -340,12 +340,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
+      "state_avg": 85,
       "value": 94
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "The National Anti-Doping (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
+      {
+        "date": "28.12.2026",
+        "title": "Regarding need to address the servere drought situation and agrarian distress in Maharashtra",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "Simhastha Kumbh Mela 2027 works",
+        "type": "Special Mention"
+      },
       {
         "date": "28.07.2026",
         "title": "Regarding need to expedite completion of all sanctioned National Highway Projects in Nashik, Maharashtra and ensure fair compensation and rehabilitation to affected farmers",
@@ -378,13 +393,13 @@
       },
       {
         "date": "16.03.2026",
-        "title": "Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways",
-        "type": "Demands for Grants"
+        "title": "Regarding need to integrate essential dental treatments with Standard Health Insuance Policies and public health schemes",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "16.03.2026",
-        "title": "Regarding need to integrate essential dental treatments with Standard Health Insuance Policies and public health schemes",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways",
+        "type": "Demands for Grants"
       },
       {
         "date": "02.02.2026",
@@ -438,7 +453,7 @@
       },
       {
         "date": "03.04.2025",
-        "title": "Demand for Investigation into Misuse of Subsidized Urea and Its Impact on Farmers",
+        "title": "Request for Imposition of President�s Rule in Disputed Marathi-Speaking Border Districts",
         "type": "Special Mention"
       },
       {
@@ -448,7 +463,7 @@
       },
       {
         "date": "03.04.2025",
-        "title": "Request for Imposition of President�s Rule in Disputed Marathi-Speaking Border Districts",
+        "title": "Demand for Investigation into Misuse of Subsidized Urea and Its Impact on Farmers",
         "type": "Special Mention"
       },
       {
@@ -528,19 +543,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 32,
-      "value": 36
+      "national_avg": 22.9,
+      "state_avg": 34.1,
+      "value": 39
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.9,
+      "national_avg": 0.7,
+      "state_avg": 1.6,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 181,
-      "value": 80
+      "national_avg": 126,
+      "state_avg": 190,
+      "value": 85
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/parag-prakash-waje"
   },

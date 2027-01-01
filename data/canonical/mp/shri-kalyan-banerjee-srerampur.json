@@ -323,12 +323,32 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 68,
       "value": 75
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "The National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "The tragic loss of lives due to the coal mine explosion in West Bengal",
+        "type": "Clarification on the Statement by Minister"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "Ayushman Bharat coverage in West Bengal",
+        "type": "Special Mention"
+      },
       {
         "date": "17.04.2026",
         "title": "The Constitution (131st Amendment) Bill, 2026. ii) The Union Territories Laws (Amendment) Bill, 2026. iii) The Delimitation Bill, 2026.",
@@ -456,19 +476,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 12.6,
-      "value": 25
+      "national_avg": 22.9,
+      "state_avg": 13.5,
+      "value": 29
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": 0.1,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 66,
-      "value": 72
+      "national_avg": 126,
+      "state_avg": 69,
+      "value": 76
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/kalyan-banerjee"
   },

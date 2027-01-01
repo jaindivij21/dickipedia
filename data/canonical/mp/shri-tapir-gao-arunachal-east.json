@@ -361,12 +361,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 98,
       "value": 98
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
       {
         "date": "02.04.2026",
         "title": "The Central Armed Police Forces (General Administration) Bill, 2026",
@@ -424,19 +429,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 11,
-      "value": 11
+      "national_avg": 22.9,
+      "state_avg": 12,
+      "value": 12
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": null,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 113,
-      "value": 113
+      "national_avg": 126,
+      "state_avg": 117,
+      "value": 117
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/tapir-gao"
   },

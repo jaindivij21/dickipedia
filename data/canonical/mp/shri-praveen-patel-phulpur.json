@@ -398,12 +398,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 92,
       "value": 97
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Regarding need to set up a super speciality institute for cancer and heart diseases in Phulpur Parliamentary Constituency, Uttar Pradesh",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "04.08.2026",
         "title": "Regarding need to expand flight services and introduce night landing operations at Prayagraj Airport, Uttar Pradesh",
@@ -516,13 +521,13 @@
       },
       {
         "date": "27.03.2025",
-        "title": "Concerns Over Judicial Integrity and Public Trust in Allahabad High Court",
-        "type": "Special Mention"
+        "title": "Regarding need to revive Mau Aima Cooperative Spinning Mill in Prayagraj, Uttar Pradesh",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "27.03.2025",
-        "title": "Regarding need to revive Mau Aima Cooperative Spinning Mill in Prayagraj, Uttar Pradesh",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Concerns Over Judicial Integrity and Public Trust in Allahabad High Court",
+        "type": "Special Mention"
       },
       {
         "date": "21.03.2025",
@@ -591,19 +596,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.8,
-      "value": 37
+      "national_avg": 22.9,
+      "state_avg": 24.1,
+      "value": 38
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
+      "national_avg": 0.7,
+      "state_avg": 0.5,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 90,
-      "value": 334
+      "national_avg": 126,
+      "state_avg": 95,
+      "value": 350
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/praveen-patel"
   },

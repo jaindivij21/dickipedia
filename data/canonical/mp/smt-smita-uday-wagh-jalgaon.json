@@ -312,12 +312,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
-      "value": 97
+      "state_avg": 85,
+      "value": 94
     },
     "debate_titles": [
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "07.08.2026",
         "title": "Regarding need to relax the provisions under PM Fasal Bima Yojana to enable the farmers for hassle-free access to insurance benefits under the scheme",
@@ -340,12 +345,12 @@
       },
       {
         "date": "02.04.2026",
-        "title": "Need to Restore Railway Fare Concessions for Senior Citizens and Women",
+        "title": "Request for Enhancing Women�s Participation in the Higher Judiciary up to at Least 30 Percent",
         "type": "Special Mention"
       },
       {
         "date": "02.04.2026",
-        "title": "Request for Enhancing Women�s Participation in the Higher Judiciary up to at Least 30 Percent",
+        "title": "Need to Restore Railway Fare Concessions for Senior Citizens and Women",
         "type": "Special Mention"
       },
       {
@@ -415,13 +420,13 @@
       },
       {
         "date": "05.12.2025",
-        "title": "Inclusion of Tribal-Dominated Villages of Jalgaon Constituency under the �Dharti Aaba Janjatiya Gram Utthan Abhiyan",
-        "type": "Special Mention"
+        "title": "Regarding need to undertake repair of the old and dilapidated bridge on Girna river in Jalgaon parliamentary Constituency, Rajasthan",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "05.12.2025",
-        "title": "Regarding need to undertake repair of the old and dilapidated bridge on Girna river in Jalgaon parliamentary Constituency, Rajasthan",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Inclusion of Tribal-Dominated Villages of Jalgaon Constituency under the �Dharti Aaba Janjatiya Gram Utthan Abhiyan",
+        "type": "Special Mention"
       },
       {
         "date": "04.12.2025",
@@ -600,19 +605,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 32,
-      "value": 56
+      "national_avg": 22.9,
+      "state_avg": 34.1,
+      "value": 57
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.9,
+      "national_avg": 0.7,
+      "state_avg": 1.6,
       "value": 5
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 181,
-      "value": 301
+      "national_avg": 126,
+      "state_avg": 190,
+      "value": 315
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/smita-uday-wagh"
   },

@@ -438,12 +438,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 70,
-      "value": 69
+      "state_avg": 69,
+      "value": 70
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "Drug abuse and smuggling in Punjab",
+        "type": "Special Mention"
+      },
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "28.07.2026",
         "title": "The Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026",
@@ -591,19 +601,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 15.4,
-      "value": 29
+      "national_avg": 22.9,
+      "state_avg": 16.3,
+      "value": 31
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.2,
-      "value": 0
+      "national_avg": 0.7,
+      "state_avg": 0.3,
+      "value": 2
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 72,
-      "value": 90
+      "national_avg": 126,
+      "state_avg": 75,
+      "value": 94
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/harsimrat-kaur-badal"
   },

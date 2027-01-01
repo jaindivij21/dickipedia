@@ -362,12 +362,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
-      "value": 77
+      "state_avg": 85,
+      "value": 78
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Regarding need to provide urgent drought relief package to Telangana",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "24.12.2026",
+        "title": "Regarding need to prioritize development of heritage sites in Telangana under National Policy for Heritage Public-Private Partnership (Heritage-PPP)",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "10.08.2026",
         "title": "Regarding need for a balanced approach towards Ethanol production to safeguard food security and water resources",
@@ -460,19 +470,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 16.2,
-      "value": 18
+      "national_avg": 22.9,
+      "state_avg": 18.1,
+      "value": 20
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.1,
+      "national_avg": 0.7,
+      "state_avg": 0.3,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 123,
-      "value": 142
+      "national_avg": 126,
+      "state_avg": 129,
+      "value": 149
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/ramasahayam-raghuram-reddy"
   },

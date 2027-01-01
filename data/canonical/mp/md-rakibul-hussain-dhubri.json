@@ -407,12 +407,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 85,
-      "value": 82
+      "state_avg": 86,
+      "value": 83
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Intervene to stop the eviction drives; rehabilitation, alternative housing and compensation immediately.",
+        "type": "Special Mention"
+      },
+      {
+        "date": "21.12.2026",
+        "title": "Regarding need to rehabilitate the families displaced due to eviction drive in Assam",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "11.08.2026",
         "title": "Regarding need to address the flood situation in Assam and declare the calamity as a National problem",
@@ -510,19 +520,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 15.2,
-      "value": 19
+      "national_avg": 22.9,
+      "state_avg": 16.3,
+      "value": 21
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.1,
+      "national_avg": 0.7,
+      "state_avg": 0.3,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 92,
-      "value": 113
+      "national_avg": 126,
+      "state_avg": 97,
+      "value": 120
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/rakibul-hussain"
   },

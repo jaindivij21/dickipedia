@@ -380,12 +380,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 96,
-      "value": 89
+      "value": 90
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "The National Anti-Doping (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
+      {
+        "date": "21.12.2026",
+        "title": "Regarding need to expedite approvals and commence works on the Indira Gandhi Canal drinking water project for Sikar and Jhunjhunu districts, Rajasthan",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "29.07.2026",
         "title": "Regarding implementation of 33% reservation for women in Legislatures",
@@ -393,13 +403,13 @@
       },
       {
         "date": "01.04.2026",
-        "title": "The Jan Vishwas (Amendment of Provisions) Bill, 2026",
-        "type": "Government Bills"
+        "title": "Concern over proposed demolition of houses and shops along highways in Rajasthan",
+        "type": "Special Mention"
       },
       {
         "date": "01.04.2026",
-        "title": "Concern over proposed demolition of houses and shops along highways in Rajasthan",
-        "type": "Special Mention"
+        "title": "The Jan Vishwas (Amendment of Provisions) Bill, 2026",
+        "type": "Government Bills"
       },
       {
         "date": "30.03.2026",
@@ -573,19 +583,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 33.7,
-      "value": 37
+      "national_avg": 22.9,
+      "state_avg": 35.3,
+      "value": 39
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.8,
+      "national_avg": 0.7,
+      "state_avg": 1.6,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 161,
-      "value": 148
+      "national_avg": 126,
+      "state_avg": 170,
+      "value": 154
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/amraram"
   },

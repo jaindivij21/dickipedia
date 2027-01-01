@@ -175,7 +175,7 @@
       }
     ]
   },
-  "inference_count": 4,
+  "inference_count": 3,
   "inferences": [
     {
       "detail": "Assets increased by ₹4.10 Cr between affidavits, while declared income across 4 ITR years totalled ₹50.1 L.",
@@ -219,19 +219,6 @@
       "severity": "notable",
       "sources": [
         "mplads"
-      ]
-    },
-    {
-      "detail": "PRS lists no debate, special mention or other intervention for this member across the 18th Lok Sabha.",
-      "headline": "Left no recorded intervention on the floor of the House",
-      "key": "floor_silent",
-      "numbers": {
-        "interventions": 0,
-        "questions": 43
-      },
-      "severity": "notable",
-      "sources": [
-        "prs"
       ]
     }
   ],
@@ -358,26 +345,32 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
-      "value": 64
+      "state_avg": 85,
+      "value": 65
     },
-    "debate_titles": [],
+    "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      }
+    ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 32,
-      "value": 0
+      "national_avg": 22.9,
+      "state_avg": 34.1,
+      "value": 1
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.9,
+      "national_avg": 0.7,
+      "state_avg": 1.6,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 181,
-      "value": 88
+      "national_avg": 126,
+      "state_avg": 190,
+      "value": 92
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/aashtikar-patil-nagesh-bapurao"
   },

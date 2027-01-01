@@ -383,12 +383,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 94,
-      "value": 97
+      "value": 98
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "Lion attacks in Gujarat",
+        "type": "Special Mention"
+      },
       {
         "date": "27.03.2026",
         "title": "Request to Provide Financial Assistance to Farmers Suffering Crop Loss in Gujarat.",
@@ -426,19 +431,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 11.4,
-      "value": 7
+      "national_avg": 22.9,
+      "state_avg": 12,
+      "value": 8
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0,
-      "value": 1
+      "national_avg": 0.7,
+      "state_avg": 0.2,
+      "value": 4
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 127,
-      "value": 142
+      "national_avg": 126,
+      "state_avg": 135,
+      "value": 149
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/parshottambhai-rupala"
   },

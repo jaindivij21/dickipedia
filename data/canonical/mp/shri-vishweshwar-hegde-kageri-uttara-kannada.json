@@ -387,12 +387,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 80,
+      "state_avg": 81,
       "value": 95
     },
     "debate_titles": [
+      {
+        "date": "22.12.2026",
+        "title": "Regarding need to expedite completion of construction work on Haveri-Yekkambi-Sirsi section of NH-766E in Karnataka",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "18.03.2026",
         "title": "Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers Welfare",
@@ -460,19 +465,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 11.7,
-      "value": 13
+      "national_avg": 22.9,
+      "state_avg": 12.3,
+      "value": 14
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": 0.1,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 96,
-      "value": 245
+      "national_avg": 126,
+      "state_avg": 102,
+      "value": 262
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/vishweshwar-hegde"
   },

@@ -305,12 +305,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 96,
       "value": 98
     },
     "debate_titles": [
+      {
+        "date": "30.12.2026",
+        "title": "Regarding need to set up a Kendriya Vidyalaya and a Jawahar Navodaya Vidyalaya in Salumber district, Rajasthan",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
+      {
+        "date": "24.12.2026",
+        "title": "Regarding need to develop a hostel and coaching centre for Rajasthan's youth at Udaipur House situated in Delhi",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "03.08.2026",
         "title": "Regarding construction of new railway lines in Udaipur Parliamentary Constituency, Rajasthan",
@@ -503,19 +518,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 33.7,
-      "value": 38
+      "national_avg": 22.9,
+      "state_avg": 35.3,
+      "value": 41
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.8,
-      "value": 0
+      "national_avg": 0.7,
+      "state_avg": 1.6,
+      "value": 3
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 161,
-      "value": 252
+      "national_avg": 126,
+      "state_avg": 170,
+      "value": 270
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/manna-lal-rawat"
   },

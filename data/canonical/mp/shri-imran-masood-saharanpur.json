@@ -511,12 +511,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 92,
-      "value": 92
+      "value": 91
     },
     "debate_titles": [
+      {
+        "date": "23.12.2026",
+        "title": "Toll collection on national highways",
+        "type": "Special Mention"
+      },
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "24.07.2026",
         "title": "Regarding need for comprehensive plan for control and prevention of annual floods in Saharanpur and other districts of Uttar Pradesh",
@@ -569,13 +579,13 @@
       },
       {
         "date": "17.03.2025",
-        "title": "Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways",
-        "type": "Budget (General)"
+        "title": "Request to Include Specialized Medical Facilities in Saharanpur Under Existing Health Schemes",
+        "type": "Special Mention"
       },
       {
         "date": "17.03.2025",
-        "title": "Request to Include Specialized Medical Facilities in Saharanpur Under Existing Health Schemes",
-        "type": "Special Mention"
+        "title": "Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways",
+        "type": "Budget (General)"
       },
       {
         "date": "16.12.2024",
@@ -614,19 +624,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.8,
-      "value": 19
+      "national_avg": 22.9,
+      "state_avg": 24.1,
+      "value": 21
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
+      "national_avg": 0.7,
+      "state_avg": 0.5,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 90,
-      "value": 121
+      "national_avg": 126,
+      "state_avg": 95,
+      "value": 130
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/imran-masood"
   },

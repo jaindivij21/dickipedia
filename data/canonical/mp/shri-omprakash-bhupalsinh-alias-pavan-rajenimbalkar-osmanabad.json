@@ -501,12 +501,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
+      "state_avg": 85,
       "value": 97
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "The Railways (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
+      {
+        "date": "22.12.2026",
+        "title": "Supplementary Demands for Grants � First Batch for 2026-27",
+        "type": "Demands for Grants"
+      },
       {
         "date": "03.08.2026",
         "title": "Regarding need to provide crop insurance compensation to eligible farmers in various districts of Maharashtra under the Pradhan Mantri Fasal Bima Yojana",
@@ -584,12 +594,12 @@
       },
       {
         "date": "04.12.2025",
-        "title": "Request for Special Relief Package for Grape Growers and Guaranteed Pricing for Onion Farmers in Nashik District",
+        "title": "Request for Central Aid and Accurate Reporting on Flood-Affected Areas in Maharashtra",
         "type": "Special Mention"
       },
       {
         "date": "04.12.2025",
-        "title": "Request for Central Aid and Accurate Reporting on Flood-Affected Areas in Maharashtra",
+        "title": "Request for Special Relief Package for Grape Growers and Guaranteed Pricing for Onion Farmers in Nashik District",
         "type": "Special Mention"
       },
       {
@@ -614,6 +624,11 @@
       },
       {
         "date": "03.04.2025",
+        "title": "Demand for Granting Shaheed Status and Bharat Ratna to Bhagat Singh",
+        "type": "Special Mention"
+      },
+      {
+        "date": "03.04.2025",
         "title": "Request for Industrial Development to Empower Unemployed Youth in Backward Districts",
         "type": "Special Mention"
       },
@@ -623,18 +638,13 @@
         "type": "Special Mention"
       },
       {
-        "date": "03.04.2025",
-        "title": "Demand for Granting Shaheed Status and Bharat Ratna to Bhagat Singh",
-        "type": "Special Mention"
-      },
-      {
         "date": "28.03.2025",
         "title": "Regarding need to extend time-limit for procurement of Soyabean from farmers by NAFED in Maharashtra",
         "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "27.03.2025",
-        "title": "Request for Streamlining and Extending Cotton Procurement by CCI",
+        "title": "Request for Strict Action Against Disrespectful Remarks on National Heroes Like Maharana Sanga",
         "type": "Special Mention"
       },
       {
@@ -644,7 +654,7 @@
       },
       {
         "date": "27.03.2025",
-        "title": "Request for Strict Action Against Disrespectful Remarks on National Heroes Like Maharana Sanga",
+        "title": "Request for Streamlining and Extending Cotton Procurement by CCI",
         "type": "Special Mention"
       },
       {
@@ -664,17 +674,17 @@
       },
       {
         "date": "26.03.2025",
+        "title": "Condemnation of Inappropriate Judicial Remarks and Demand for Action",
+        "type": "Special Mention"
+      },
+      {
+        "date": "26.03.2025",
         "title": "Request to Increase Deposit Insurance Cover for Senior Citizens & Strengthen Cooperative Banking Sector",
         "type": "Special Mention"
       },
       {
         "date": "26.03.2025",
         "title": "Request to Merge Sub-District and District Hospitals for Better Healthcare in Bhiwandi",
-        "type": "Special Mention"
-      },
-      {
-        "date": "26.03.2025",
-        "title": "Condemnation of Inappropriate Judicial Remarks and Demand for Action",
         "type": "Special Mention"
       },
       {
@@ -769,6 +779,16 @@
       },
       {
         "date": "08.08.2024",
+        "title": "Regarding need to expedite construction of NH 65 in Osmanabad Parliamentary Constituency, Maharashtra",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "08.08.2024",
+        "title": "Request to govt. to kindly disburse the crop loan according to the targets fixed district-wise",
+        "type": "Special Mention"
+      },
+      {
+        "date": "08.08.2024",
         "title": "Demand to govt. that at least 4 lakh should be given for PMAY and make necessary changes in the criteria for the PMAY scheme",
         "type": "Special Mention"
       },
@@ -781,16 +801,6 @@
         "date": "08.08.2024",
         "title": "Request to govt. provide financial assistance of 50,000 per hectare to the farmers affected by floods",
         "type": "Special Mention"
-      },
-      {
-        "date": "08.08.2024",
-        "title": "Request to govt. to kindly disburse the crop loan according to the targets fixed district-wise",
-        "type": "Special Mention"
-      },
-      {
-        "date": "08.08.2024",
-        "title": "Regarding need to expedite construction of NH 65 in Osmanabad Parliamentary Constituency, Maharashtra",
-        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "05.08.2024",
@@ -814,7 +824,7 @@
       },
       {
         "date": "24.07.2024",
-        "title": "Demand to extend Right to education till graduation",
+        "title": "Request to govt conduct the caste census as soon as possible and give reservation to maratha-dhangar community",
         "type": "Special Mention"
       },
       {
@@ -824,7 +834,7 @@
       },
       {
         "date": "24.07.2024",
-        "title": "Request to govt conduct the caste census as soon as possible and give reservation to maratha-dhangar community",
+        "title": "Demand to extend Right to education till graduation",
         "type": "Special Mention"
       },
       {
@@ -854,19 +864,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 32,
-      "value": 69
+      "national_avg": 22.9,
+      "state_avg": 34.1,
+      "value": 71
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.9,
-      "value": 1
+      "national_avg": 0.7,
+      "state_avg": 1.6,
+      "value": 4
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 181,
-      "value": 200
+      "national_avg": 126,
+      "state_avg": 190,
+      "value": 207
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/omprakash"
   },

@@ -356,12 +356,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 89,
       "value": 99
     },
     "debate_titles": [
+      {
+        "date": "21.12.2026",
+        "title": "Regarding need to implement a 'One Nation One Rate' policy to ensure uniform remunerative prices for sugarcane farmers",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "10.08.2026",
         "title": "Regarding relaxation of forest law provisions for civic amenities in Don Area in Valmiki Nagar Parliamentary Constituency, Bihar and measures to address the problems of landerosion affected people in Kailash Nagar area of the constituency",
@@ -524,19 +529,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 22.9,
-      "value": 32
+      "national_avg": 22.9,
+      "state_avg": 24.3,
+      "value": 33
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.6,
+      "national_avg": 0.7,
+      "state_avg": 0.8,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 104,
-      "value": 132
+      "national_avg": 126,
+      "state_avg": 110,
+      "value": 139
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/sunil-kumar"
   },

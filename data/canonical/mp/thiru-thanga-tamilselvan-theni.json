@@ -619,12 +619,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 80,
-      "value": 81
+      "value": 82
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Regarding need to provide citizenship or long term visas to Sri Lankan Tamils residing in Tamil Nadu for more than 30 years",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "22.12.2026",
+        "title": "Supplementary Demands for Grants � First Batch for 2026-27",
+        "type": "Demands for Grants"
+      },
+      {
+        "date": "21.12.2026",
+        "title": "Regarding need to review the decision to hand over the Usilampatti-Theni-Bodinayakkanur section bypass project work on NH85 in Tamil Nadu to NHAI",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "05.08.2026",
         "title": "Regarding need to expedite construction of permanent building for Kendriya Vidyalaya at Vadaveernaikenpatti village in Theni district, Tamil Nadu",
@@ -767,19 +782,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 25.6,
-      "value": 28
+      "national_avg": 22.9,
+      "state_avg": 26.9,
+      "value": 31
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.6,
+      "national_avg": 0.7,
+      "state_avg": 1.1,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 132,
-      "value": 108
+      "national_avg": 126,
+      "state_avg": 139,
+      "value": 117
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/thanga-tamil-selvan"
   },

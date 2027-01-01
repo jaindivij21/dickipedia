@@ -394,12 +394,22 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 84,
+      "state_avg": 85,
       "value": 94
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Regarding need to expedite forest clearances for completion of road projects in Adilabad Parliamentary Constituency, Telangana",
+        "type": "LS - Matters under (Rule-377)"
+      },
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
       {
         "date": "28.07.2026",
         "title": "Regarding need for revival of Adilabad Cement Factory in Telangana",
@@ -452,19 +462,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 16.2,
-      "value": 10
+      "national_avg": 22.9,
+      "state_avg": 18.1,
+      "value": 12
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.1,
+      "national_avg": 0.7,
+      "state_avg": 0.3,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 123,
-      "value": 154
+      "national_avg": 126,
+      "state_avg": 129,
+      "value": 161
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/godam-nagesh"
   },

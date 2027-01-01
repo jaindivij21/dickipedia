@@ -334,12 +334,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 80,
+      "state_avg": 81,
       "value": 96
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "Union Home Ministry to review NCORD meetings at state level, seek action-taken reports and direct the state to act.",
+        "type": "Special Mention"
+      },
       {
         "date": "11.08.2026",
         "title": "Regarding need to evaluate the Restructured Weather-Based Crop Insurance Scheme (RWBCIS) for plantation crops to ensure protection to farmers",
@@ -422,13 +427,13 @@
       },
       {
         "date": "06.08.2025",
-        "title": "Regarding need to reclassify the districts in Dakshina Kannada and other Western Ghat districts of Karnataka as hilly terrain and accordingly relax the norms under PMGSY-IV for road connectivity therein",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "The Merchant Shipping Bill, 2024",
+        "type": "Government Bills"
       },
       {
         "date": "06.08.2025",
-        "title": "The Merchant Shipping Bill, 2024",
-        "type": "Government Bills"
+        "title": "Regarding need to reclassify the districts in Dakshina Kannada and other Western Ghat districts of Karnataka as hilly terrain and accordingly relax the norms under PMGSY-IV for road connectivity therein",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "25.07.2025",
@@ -527,19 +532,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 11.7,
-      "value": 37
+      "national_avg": 22.9,
+      "state_avg": 12.3,
+      "value": 38
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": 0.1,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 96,
-      "value": 214
+      "national_avg": 126,
+      "state_avg": 102,
+      "value": 223
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta"
   },

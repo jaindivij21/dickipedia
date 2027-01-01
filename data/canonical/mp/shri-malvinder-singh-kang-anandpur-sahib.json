@@ -305,12 +305,32 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 70,
+      "state_avg": 69,
       "value": 95
     },
     "debate_titles": [
+      {
+        "date": "29.12.2026",
+        "title": "The National Anti-Doping (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "i) The Central Goods and Services Tax (Amendment) Bill, 2026; ii) The Integrated Goods and Services Tax (Amendment) Bill, 2026; and iii) The Union Territory Goods and Services Tax (Amendment) Bill, 2026.",
+        "type": "Government Bills"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "The National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026",
+        "type": "Government Bills"
+      },
+      {
+        "date": "22.12.2026",
+        "title": "Supplementary Demands for Grants � First Batch for 2026-27",
+        "type": "Demands for Grants"
+      },
       {
         "date": "07.08.2026",
         "title": "Regarding need to strengthen the procurement system, integrated logistics & storage facilities for various crops in Punjab",
@@ -363,13 +383,13 @@
       },
       {
         "date": "11.12.2025",
-        "title": "Request for Renaming Veer Baal Diwas as Sahibzada Shahadat Diwas in Respect of Sikh Religious Sentiments",
-        "type": "Special Mention"
+        "title": "Regarding need to set up an AIIMS/PGIMER like hospital in Sri Anandpur Sahib Parliamentary Constituency in Punjab",
+        "type": "LS - Matters under (Rule-377)"
       },
       {
         "date": "11.12.2025",
-        "title": "Regarding need to set up an AIIMS/PGIMER like hospital in Sri Anandpur Sahib Parliamentary Constituency in Punjab",
-        "type": "LS - Matters under (Rule-377)"
+        "title": "Request for Renaming Veer Baal Diwas as Sahibzada Shahadat Diwas in Respect of Sikh Religious Sentiments",
+        "type": "Special Mention"
       },
       {
         "date": "08.12.2025",
@@ -438,18 +458,18 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 15.4,
-      "value": 25
+      "national_avg": 22.9,
+      "state_avg": 16.3,
+      "value": 29
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.2,
+      "national_avg": 0.7,
+      "state_avg": 0.3,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 72,
+      "national_avg": 126,
+      "state_avg": 75,
       "value": 74
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/malvinder-singh-kang"

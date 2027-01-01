@@ -464,12 +464,27 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 84,
-      "value": 87
+      "value": 88
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "Old-age pensions stopped",
+        "type": "Special Mention"
+      },
+      {
+        "date": "23.12.2026",
+        "title": "Regarding need to adopt systematic and scientific approach for conservation of surface water and river interlinking in the country",
+        "type": "LS - Matters under (Rule-377)"
+      },
       {
         "date": "22.07.2026",
         "title": "Regarding need to ensure doorstep delivery of pensions and foodgrains to elderly and Divyangjan under various Government Schemes in Nabarangpur, Odisha",
@@ -552,19 +567,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 25.5,
-      "value": 16
+      "national_avg": 22.9,
+      "state_avg": 26.4,
+      "value": 19
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.3,
+      "national_avg": 0.7,
+      "state_avg": 0.6,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 139,
-      "value": 220
+      "national_avg": 126,
+      "state_avg": 145,
+      "value": 233
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/balabhadra-majhi"
   },

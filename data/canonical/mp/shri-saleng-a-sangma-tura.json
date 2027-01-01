@@ -287,12 +287,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
       "state_avg": 78,
       "value": 93
     },
     "debate_titles": [
+      {
+        "date": "28.12.2026",
+        "title": "Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals � Journey towards Viksit Bharat",
+        "type": "LS - Short Duration Discussions (Rule-193)"
+      },
       {
         "date": "16.12.2025",
         "title": "Regarding need for establishment of medical and nursing colleges in Meghalaya",
@@ -350,19 +355,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 10,
-      "value": 11
+      "national_avg": 22.9,
+      "state_avg": 11,
+      "value": 12
     },
     "pmbs": {
-      "national_avg": 0.4,
+      "national_avg": 0.7,
       "state_avg": null,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 17,
-      "value": 14
+      "national_avg": 126,
+      "state_avg": 20,
+      "value": 17
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/saleng-a-sangma"
   },

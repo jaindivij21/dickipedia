@@ -463,12 +463,17 @@
   "profile_url": "",
   "prs_detail": {
     "attendance": {
-      "national_avg": 85,
+      "national_avg": 86,
       "sessions": [],
-      "state_avg": 70,
-      "value": 83
+      "state_avg": 69,
+      "value": 80
     },
     "debate_titles": [
+      {
+        "date": "30.11.2026",
+        "title": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026",
+        "type": "Government Bills"
+      },
       {
         "date": "28.07.2026",
         "title": "The Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026",
@@ -581,6 +586,11 @@
       },
       {
         "date": "16.12.2024",
+        "title": "Demand to raise the amount of MPLAD",
+        "type": "Special Mention"
+      },
+      {
+        "date": "16.12.2024",
         "title": "Demand for more funds in Punjab for sports",
         "type": "Special Mention"
       },
@@ -588,11 +598,6 @@
         "date": "16.12.2024",
         "title": "Supplementary Demands for Grants - First Batch for 2024-25",
         "type": "Budget (General)"
-      },
-      {
-        "date": "16.12.2024",
-        "title": "Demand to raise the amount of MPLAD",
-        "type": "Special Mention"
       },
       {
         "date": "12.12.2024",
@@ -626,19 +631,19 @@
       }
     ],
     "debates": {
-      "national_avg": 21.5,
-      "state_avg": 15.4,
-      "value": 31
+      "national_avg": 22.9,
+      "state_avg": 16.3,
+      "value": 32
     },
     "pmbs": {
-      "national_avg": 0.4,
-      "state_avg": 0.2,
+      "national_avg": 0.7,
+      "state_avg": 0.3,
       "value": 0
     },
     "questions": {
-      "national_avg": 120,
-      "state_avg": 72,
-      "value": 100
+      "national_avg": 126,
+      "state_avg": 75,
+      "value": 105
     },
     "url": "https://prsindia.org/mptrack/18th-lok-sabha/gurmeet-singh-meet-hayer"
   },
